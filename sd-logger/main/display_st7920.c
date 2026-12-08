@@ -1,6 +1,5 @@
 #include "display_st7920.h"
 #include "config_pins.h"
-#include "driver/spi_master.h"
 #include "driver/gpio.h"
 #include "freertos/FreeRTOS.h"
 #include "freertos/task.h"
@@ -16,7 +15,7 @@ static const char *TAG = "ST7920";
 #define LCD_H 64
 #define FB_BYTES (LCD_W * LCD_H / 8)
 
-static spi_device_handle_t s_spi_dev = NULL;
+static bool s_initialized = false;
 static uint8_t s_fb[FB_BYTES];
 static uint8_t s_prev_fb[FB_BYTES];
 static bool s_force_full_redraw = true;
@@ -120,26 +119,27 @@ static const uint8_t font5x7[95][5] = {
     {0x08, 0x08, 0x2A, 0x1C, 0x08}  // 126 '~'
 };
 
-static inline void st7920_encode_byte(uint8_t *dst, bool is_data, uint8_t val) {
-    dst[0] = is_data ? 0xFA : 0xF8;
-    dst[1] = (uint8_t)(val & 0xF0);
-    dst[2] = (uint8_t)((val << 4) & 0xF0);
+static inline void st7920_shift_out(uint8_t b) {
+    for (int bit = 7; bit >= 0; bit--) {
+        gpio_set_level(PIN_ST7920_SID, (b >> bit) & 1);
+        esp_rom_delay_us(4);
+        gpio_set_level(PIN_ST7920_CLK, 1);
+        esp_rom_delay_us(5);
+        gpio_set_level(PIN_ST7920_CLK, 0);
+        esp_rom_delay_us(3);
+    }
 }
 
 static void st7920_send_byte(bool is_data, uint8_t val) {
-    if (!s_spi_dev) return;
-    uint8_t pkt[3];
-    st7920_encode_byte(pkt, is_data, val);
-
-    spi_transaction_t t = {
-        .length = 24,
-        .tx_buffer = pkt,
-    };
-
+    gpio_set_level(PIN_ST7920_CLK, 0);
     gpio_set_level(PIN_ST7920_CS, 1);
-    esp_rom_delay_us(2);
-    spi_device_polling_transmit(s_spi_dev, &t);
-    esp_rom_delay_us(2);
+    esp_rom_delay_us(5);
+
+    st7920_shift_out(is_data ? 0xFA : 0xF8);
+    st7920_shift_out((uint8_t)(val & 0xF0));
+    st7920_shift_out((uint8_t)((val << 4) & 0xF0));
+
+    esp_rom_delay_us(5);
     gpio_set_level(PIN_ST7920_CS, 0);
     esp_rom_delay_us(20);
 }
@@ -149,43 +149,24 @@ static inline void st7920_cmd(uint8_t cmd) {
 }
 
 static void st7920_flush_row(uint8_t row) {
-    if (!s_spi_dev || row >= 32) return;
+    if (!s_initialized || row >= 32) return;
 
-    // 2 address commands + 16 top bytes + 16 bottom bytes = 34 logical bytes -> 102 SPI bytes
-    uint8_t tx_buf[34 * 3];
-    int idx = 0;
-
-    st7920_encode_byte(&tx_buf[idx], false, (uint8_t)(0x80 | row));
-    idx += 3;
-    st7920_encode_byte(&tx_buf[idx], false, 0x80);
-    idx += 3;
+    st7920_cmd((uint8_t)(0x80 | row));
+    st7920_cmd(0x80);
 
     const uint8_t *top = &s_fb[row * 16];
     for (int i = 0; i < 16; i++) {
-        st7920_encode_byte(&tx_buf[idx], true, top[i]);
-        idx += 3;
+        st7920_send_byte(true, top[i]);
     }
 
     const uint8_t *bot = &s_fb[(row + 32) * 16];
     for (int i = 0; i < 16; i++) {
-        st7920_encode_byte(&tx_buf[idx], true, bot[i]);
-        idx += 3;
+        st7920_send_byte(true, bot[i]);
     }
-
-    spi_transaction_t t = {
-        .length = sizeof(tx_buf) * 8,
-        .tx_buffer = tx_buf,
-    };
-
-    gpio_set_level(PIN_ST7920_CS, 1);
-    esp_rom_delay_us(3);
-    spi_device_polling_transmit(s_spi_dev, &t);
-    esp_rom_delay_us(3);
-    gpio_set_level(PIN_ST7920_CS, 0);
-    esp_rom_delay_us(20);
 }
 
 static void st7920_flush_dirty(void) {
+    int flushed = 0;
     for (uint8_t row = 0; row < 32; row++) {
         size_t top_off = (size_t)row * 16;
         size_t bot_off = (size_t)(row + 32) * 16;
@@ -193,6 +174,10 @@ static void st7920_flush_dirty(void) {
             memcmp(&s_fb[top_off], &s_prev_fb[top_off], 16) != 0 ||
             memcmp(&s_fb[bot_off], &s_prev_fb[bot_off], 16) != 0) {
             st7920_flush_row(row);
+            flushed++;
+            if ((flushed % 8) == 0) {
+                vTaskDelay(1);
+            }
         }
     }
     memcpy(s_prev_fb, s_fb, FB_BYTES);
@@ -274,73 +259,59 @@ static void fb_draw_string_centered(int y, const char *str, int scale, bool on) 
 }
 
 esp_err_t display_st7920_init(void) {
-    ESP_LOGI(TAG, "Initializing 12864B V2.0 (ST7920 128x64) on dedicated SPI3_HOST...");
+    ESP_LOGI(TAG, "Initializing 12864B V2.0 (ST7920 128x64) via deterministic GPIO bit-bang...");
 
-    gpio_config_t cs_cfg = {
-        .pin_bit_mask = (1ULL << PIN_ST7920_CS) | (1ULL << PIN_ST7920_BL),
+    gpio_config_t io_cfg = {
+        .pin_bit_mask = (1ULL << PIN_ST7920_CS) |
+                        (1ULL << PIN_ST7920_SID) |
+                        (1ULL << PIN_ST7920_CLK) |
+                        (1ULL << PIN_ST7920_BL),
         .mode = GPIO_MODE_OUTPUT,
         .pull_up_en = GPIO_PULLUP_DISABLE,
         .pull_down_en = GPIO_PULLDOWN_DISABLE,
         .intr_type = GPIO_INTR_DISABLE,
     };
-    gpio_config(&cs_cfg);
-    gpio_set_level(PIN_ST7920_CS, 0); // Active HIGH CS -> idle LOW
-    gpio_set_level(PIN_ST7920_BL, 0); // Backlight off until first draw
+    gpio_config(&io_cfg);
+    gpio_set_level(PIN_ST7920_CS, 0);  // Active HIGH CS -> idle LOW
+    gpio_set_level(PIN_ST7920_SID, 0);
+    gpio_set_level(PIN_ST7920_CLK, 0);
+    gpio_set_level(PIN_ST7920_BL, 0);
 
-    spi_bus_config_t buscfg = {
-        .sclk_io_num = PIN_ST7920_CLK,
-        .mosi_io_num = PIN_ST7920_SID,
-        .miso_io_num = -1,
-        .quadwp_io_num = -1,
-        .quadhd_io_num = -1,
-        .max_transfer_sz = 256,
-    };
-    esp_err_t ret = spi_bus_initialize(SPI3_HOST, &buscfg, SPI_DMA_CH_AUTO);
-    if (ret != ESP_OK && ret != ESP_ERR_INVALID_STATE) {
-        ESP_LOGE(TAG, "Failed to initialize SPI3_HOST: %s", esp_err_to_name(ret));
-        return ret;
-    }
+    // Max drive capability for clean 3.3V -> 5V edges
+    gpio_set_drive_capability(PIN_ST7920_CS, GPIO_DRIVE_CAP_3);
+    gpio_set_drive_capability(PIN_ST7920_SID, GPIO_DRIVE_CAP_3);
+    gpio_set_drive_capability(PIN_ST7920_CLK, GPIO_DRIVE_CAP_3);
 
-    spi_device_interface_config_t devcfg = {
-        .clock_speed_hz = 250000, // 250 kHz -> 96 us per 3-byte frame (>72 us ST7920 execution time)
-        .mode = 0,
-        .spics_io_num = -1,       // Manual active-HIGH CS
-        .queue_size = 1,
-    };
-    ret = spi_bus_add_device(SPI3_HOST, &devcfg, &s_spi_dev);
-    if (ret != ESP_OK) {
-        ESP_LOGE(TAG, "Failed to add ST7920 SPI device: %s", esp_err_to_name(ret));
-        return ret;
-    }
+    s_initialized = true;
 
-    vTaskDelay(pdMS_TO_TICKS(50));
+    vTaskDelay(pdMS_TO_TICKS(100)); // Wait for 5V rail & ST7920 power-on reset
     st7920_cmd(0x30); // 8-bit basic instruction set
-    esp_rom_delay_us(200);
+    vTaskDelay(pdMS_TO_TICKS(5));
     st7920_cmd(0x30);
-    esp_rom_delay_us(200);
+    vTaskDelay(pdMS_TO_TICKS(1));
     st7920_cmd(0x0C); // Display ON, cursor OFF
-    esp_rom_delay_us(200);
+    vTaskDelay(pdMS_TO_TICKS(1));
     st7920_cmd(0x01); // Clear DDRAM
-    vTaskDelay(pdMS_TO_TICKS(10));
+    vTaskDelay(pdMS_TO_TICKS(15));
     st7920_cmd(0x06); // Entry mode increment
-    esp_rom_delay_us(200);
+    vTaskDelay(pdMS_TO_TICKS(1));
     st7920_cmd(0x34); // Extended instruction set (graphic OFF)
-    esp_rom_delay_us(200);
+    vTaskDelay(pdMS_TO_TICKS(1));
 
     fb_clear();
     s_force_full_redraw = true;
     st7920_flush_dirty();
 
     st7920_cmd(0x36); // Extended instruction set + Graphic display ON
-    esp_rom_delay_us(200);
+    vTaskDelay(pdMS_TO_TICKS(1));
 
-    ESP_LOGI(TAG, "ST7920 12864B V2.0 initialized (CS=GPIO%d, SID=GPIO%d, CLK=GPIO%d)",
+    ESP_LOGI(TAG, "ST7920 12864B V2.0 initialized (GPIO bit-bang CS=%d, SID=%d, CLK=%d)",
              PIN_ST7920_CS, PIN_ST7920_SID, PIN_ST7920_CLK);
     return ESP_OK;
 }
 
 void display_st7920_show_boot_logo(uint32_t duration_ms) {
-    if (!s_spi_dev) return;
+    if (!s_initialized) return;
     fb_clear();
     fb_draw_rect(0, 0, LCD_W, LCD_H, true);
     fb_draw_rect(2, 2, LCD_W - 4, LCD_H - 4, true);
@@ -519,7 +490,7 @@ static void render_system(const system_state_t *state) {
 }
 
 void display_st7920_update(const system_state_t *state) {
-    if (!s_spi_dev || !state) return;
+    if (!s_initialized || !state) return;
 
     fb_clear();
     render_top_bar(state);
