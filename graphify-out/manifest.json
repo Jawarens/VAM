@@ -1,0 +1,2396 @@
+{
+  ".vscode/settings.json": {
+    "mtime": 1793042101.2681575,
+    "seen": 1798820484.0950408,
+    "ast_hash": "83a3ad2a08f9bee68b3d699f335f6dce",
+    "semantic_hash": ""
+  },
+  "VAMeter-Firmware/app/app.cpp": {
+    "mtime": 1794147878.5794861,
+    "seen": 1798820484.0950453,
+    "ast_hash": "7a13f4158e5b7d7061b6216faa7173cc",
+    "semantic_hash": ""
+  },
+  "VAMeter-Firmware/app/app.h": {
+    "mtime": 1794147878.5799966,
+    "seen": 1798820484.0950475,
+    "ast_hash": "d332c3e18fffc784159ff8195a906fc6",
+    "semantic_hash": ""
+  },
+  "VAMeter-Firmware/app/apps/app_base_test/app_base_test.cpp": {
+    "mtime": 1794147878.5805073,
+    "seen": 1798820484.0950484,
+    "ast_hash": "967cce87014ef0baa740fa13b7899420",
+    "semantic_hash": ""
+  },
+  "VAMeter-Firmware/app/apps/app_base_test/app_base_test.h": {
+    "mtime": 1794147878.5805073,
+    "seen": 1798820484.0950491,
+    "ast_hash": "251908a2283ad3a19a5944b8c8dc2d0e",
+    "semantic_hash": ""
+  },
+  "VAMeter-Firmware/app/apps/app_files/app_files.cpp": {
+    "mtime": 1794147878.5820172,
+    "seen": 1798820484.09505,
+    "ast_hash": "404b5f7ba5af813a68fbf57ef76f68f3",
+    "semantic_hash": ""
+  },
+  "VAMeter-Firmware/app/apps/app_files/app_files.h": {
+    "mtime": 1794147878.5820172,
+    "seen": 1798820484.0950508,
+    "ast_hash": "3d67d919612862ae308a7c596ef5dbdb",
+    "semantic_hash": ""
+  },
+  "VAMeter-Firmware/app/apps/app_files/view/msc_mode.cpp": {
+    "mtime": 1794147878.5820172,
+    "seen": 1798820484.0950515,
+    "ast_hash": "66b618dc51f40e5a903cf47ebf469098",
+    "semantic_hash": ""
+  },
+  "VAMeter-Firmware/app/apps/app_files/view/record_files.cpp": {
+    "mtime": 1794147878.5835316,
+    "seen": 1798820484.0950518,
+    "ast_hash": "277835a5b8569d892941207ef5710202",
+    "semantic_hash": ""
+  },
+  "VAMeter-Firmware/app/apps/app_files/view/root.cpp": {
+    "mtime": 1794147878.5835316,
+    "seen": 1798820484.0950525,
+    "ast_hash": "aed462056d0587b0ab13bb2ea4eece2f",
+    "semantic_hash": ""
+  },
+  "VAMeter-Firmware/app/apps/app_files/view/upload_success.cpp": {
+    "mtime": 1794147878.584537,
+    "seen": 1798820484.0950532,
+    "ast_hash": "141634812d8f545cecd5c5691e126c30",
+    "semantic_hash": ""
+  },
+  "VAMeter-Firmware/app/apps/app_generator.py": {
+    "mtime": 1794147878.5850413,
+    "seen": 1798820484.0950541,
+    "ast_hash": "b42bb14cb93151415c4b3ac0eba0916c",
+    "semantic_hash": ""
+  },
+  "VAMeter-Firmware/app/apps/app_hal_test/app_hal_test.cpp": {
+    "mtime": 1794147878.5860455,
+    "seen": 1798820484.0950546,
+    "ast_hash": "8db9f689db5cb1dc943ccb45a9998241",
+    "semantic_hash": ""
+  },
+  "VAMeter-Firmware/app/apps/app_hal_test/app_hal_test.h": {
+    "mtime": 1794147878.5860455,
+    "seen": 1798820484.095055,
+    "ast_hash": "159e952831d5d89c39313954e67084ae",
+    "semantic_hash": ""
+  },
+  "VAMeter-Firmware/app/apps/app_launcher/app_launcher.cpp": {
+    "mtime": 1794147878.5865493,
+    "seen": 1798820484.0950556,
+    "ast_hash": "1d916cc047cdc381c16c0903eacce998",
+    "semantic_hash": ""
+  },
+  "VAMeter-Firmware/app/apps/app_launcher/app_launcher.h": {
+    "mtime": 1794147878.5870538,
+    "seen": 1798820484.0950563,
+    "ast_hash": "4baf2e310223bdc63e74a92165cd3656",
+    "semantic_hash": ""
+  },
+  "VAMeter-Firmware/app/apps/app_launcher/view/view.cpp": {
+    "mtime": 1794147878.5880795,
+    "seen": 1798820484.095057,
+    "ast_hash": "a0e3f17b99a9bc2c82fe4fe38b8ad1ca",
+    "semantic_hash": ""
+  },
+  "VAMeter-Firmware/app/apps/app_launcher/view/view.h": {
+    "mtime": 1794147878.5880795,
+    "seen": 1798820484.0950575,
+    "ast_hash": "f069149d7d7c1b13b52d2abe4b7c3e4f",
+    "semantic_hash": ""
+  },
+  "VAMeter-Firmware/app/apps/app_power_monitor/app_power_monitor.cpp": {
+    "mtime": 1794147878.5890849,
+    "seen": 1798820484.0950582,
+    "ast_hash": "2e633f4a58750039c3ce5794a8c3116d",
+    "semantic_hash": ""
+  },
+  "VAMeter-Firmware/app/apps/app_power_monitor/app_power_monitor.h": {
+    "mtime": 1794147878.5895886,
+    "seen": 1798820484.0950587,
+    "ast_hash": "a1a1be6af8442269d3b58d0f04cff48d",
+    "semantic_hash": ""
+  },
+  "VAMeter-Firmware/app/apps/app_power_monitor/view/view.h": {
+    "mtime": 1794147878.590646,
+    "seen": 1798820484.0950594,
+    "ast_hash": "f8c8562aea8ebb2c72c3261cda2d49b4",
+    "semantic_hash": ""
+  },
+  "VAMeter-Firmware/app/apps/app_power_monitor/view/view_more_detail.cpp": {
+    "mtime": 1794147878.590646,
+    "seen": 1798820484.0950599,
+    "ast_hash": "f61728dff3f6123a36366609b12fea6e",
+    "semantic_hash": ""
+  },
+  "VAMeter-Firmware/app/apps/app_power_monitor/view/view_simple_detail.cpp": {
+    "mtime": 1794147878.5916517,
+    "seen": 1798820484.095061,
+    "ast_hash": "9fa8f5faeef87f7b3e710f06337532d4",
+    "semantic_hash": ""
+  },
+  "VAMeter-Firmware/app/apps/app_power_monitor/view/view_single_data.cpp": {
+    "mtime": 1794147878.5921552,
+    "seen": 1798820484.0950615,
+    "ast_hash": "f3893aabee09fb96e54a9cdd15b30e9a",
+    "semantic_hash": ""
+  },
+  "VAMeter-Firmware/app/apps/app_remote/app_remote.cpp": {
+    "mtime": 1794147878.5921552,
+    "seen": 1798820484.095062,
+    "ast_hash": "0c1a7e0746be562840990dde01c01bdd",
+    "semantic_hash": ""
+  },
+  "VAMeter-Firmware/app/apps/app_remote/app_remote.h": {
+    "mtime": 1794147878.5931609,
+    "seen": 1798820484.0950625,
+    "ast_hash": "5caf2d4a56c4ebbf24d095f10a939c0a",
+    "semantic_hash": ""
+  },
+  "VAMeter-Firmware/app/apps/app_settings/app_settings.cpp": {
+    "mtime": 1794147878.5936651,
+    "seen": 1798820484.0950632,
+    "ast_hash": "3d4be9d8069b2ce622cf5297e8d0dab2",
+    "semantic_hash": ""
+  },
+  "VAMeter-Firmware/app/apps/app_settings/app_settings.h": {
+    "mtime": 1794147878.5936651,
+    "seen": 1798820484.095064,
+    "ast_hash": "643d5a2a4c0a63e7bd9cd409bad39742",
+    "semantic_hash": ""
+  },
+  "VAMeter-Firmware/app/apps/app_settings/view/about.cpp": {
+    "mtime": 1794147878.5946708,
+    "seen": 1798820484.0950646,
+    "ast_hash": "8517282d9b9dc7017a8ff5e7c240e0ad",
+    "semantic_hash": ""
+  },
+  "VAMeter-Firmware/app/apps/app_settings/view/base_test.cpp": {
+    "mtime": 1794147878.595175,
+    "seen": 1798820484.095065,
+    "ast_hash": "4719bd5bbe486a6ee62924bc588ad178",
+    "semantic_hash": ""
+  },
+  "VAMeter-Firmware/app/apps/app_settings/view/buzzer.cpp": {
+    "mtime": 1794147878.595175,
+    "seen": 1798820484.0950656,
+    "ast_hash": "dc5b391be9abf2362e560c61778d4ac5",
+    "semantic_hash": ""
+  },
+  "VAMeter-Firmware/app/apps/app_settings/view/calibration.cpp": {
+    "mtime": 1794147878.5961804,
+    "seen": 1798820484.095066,
+    "ast_hash": "1ba8317a61564a7d8f5c273e8b76bdeb",
+    "semantic_hash": ""
+  },
+  "VAMeter-Firmware/app/apps/app_settings/view/display.cpp": {
+    "mtime": 1794147878.5966847,
+    "seen": 1798820484.0950668,
+    "ast_hash": "75275f21782ff63360293fc72927f120",
+    "semantic_hash": ""
+  },
+  "VAMeter-Firmware/app/apps/app_settings/view/encoder.cpp": {
+    "mtime": 1794147878.5966847,
+    "seen": 1798820484.0950675,
+    "ast_hash": "856597e493e3cab8243decf14246756a",
+    "semantic_hash": ""
+  },
+  "VAMeter-Firmware/app/apps/app_settings/view/factory_reset.cpp": {
+    "mtime": 1794147878.5976894,
+    "seen": 1798820484.095068,
+    "ast_hash": "0d3ab2725b02feac0fc734beec887c59",
+    "semantic_hash": ""
+  },
+  "VAMeter-Firmware/app/apps/app_settings/view/language.cpp": {
+    "mtime": 1794147878.598193,
+    "seen": 1798820484.0950685,
+    "ast_hash": "71b9c58db4f2c77f20c9ec8fd11a40fc",
+    "semantic_hash": ""
+  },
+  "VAMeter-Firmware/app/apps/app_settings/view/network.cpp": {
+    "mtime": 1794147878.598193,
+    "seen": 1798820484.095069,
+    "ast_hash": "0878460be96548b67ed1912f0a58dd25",
+    "semantic_hash": ""
+  },
+  "VAMeter-Firmware/app/apps/app_settings/view/ota_upgrade.cpp": {
+    "mtime": 1794147878.599198,
+    "seen": 1798820484.0950696,
+    "ast_hash": "958e93f0269dbb160ce52adc151da38d",
+    "semantic_hash": ""
+  },
+  "VAMeter-Firmware/app/apps/app_settings/view/root.cpp": {
+    "mtime": 1794147878.599198,
+    "seen": 1798820484.0950701,
+    "ast_hash": "2dc9638c07f020750099588ff4f9b45d",
+    "semantic_hash": ""
+  },
+  "VAMeter-Firmware/app/apps/app_settings/view/startup_image.cpp": {
+    "mtime": 1794147878.5997138,
+    "seen": 1798820484.0950708,
+    "ast_hash": "f43c5320c602ed7bcace6207a01267a6",
+    "semantic_hash": ""
+  },
+  "VAMeter-Firmware/app/apps/app_startup_anim/app_startup_anim.cpp": {
+    "mtime": 1794147878.600223,
+    "seen": 1798820484.0950716,
+    "ast_hash": "42c8add24fae062ac4d3e859340d35ab",
+    "semantic_hash": ""
+  },
+  "VAMeter-Firmware/app/apps/app_startup_anim/app_startup_anim.h": {
+    "mtime": 1794147878.600223,
+    "seen": 1798820484.095072,
+    "ast_hash": "fb32b1f281d70497708709606644e1c8",
+    "semantic_hash": ""
+  },
+  "VAMeter-Firmware/app/apps/app_template/app_template.cpp": {
+    "mtime": 1794147878.600223,
+    "seen": 1798820484.0950725,
+    "ast_hash": "4926c50ed4f7a40a70877c7fd7f90bdc",
+    "semantic_hash": ""
+  },
+  "VAMeter-Firmware/app/apps/app_template/app_template.h": {
+    "mtime": 1794147878.6017375,
+    "seen": 1798820484.0950735,
+    "ast_hash": "742388136914b482fe2779c0117c0177",
+    "semantic_hash": ""
+  },
+  "VAMeter-Firmware/app/apps/app_waveform/app_waveform.cpp": {
+    "mtime": 1794147878.6022522,
+    "seen": 1798820484.095074,
+    "ast_hash": "a534474227dc8dfe3a7519695ee9c428",
+    "semantic_hash": ""
+  },
+  "VAMeter-Firmware/app/apps/app_waveform/app_waveform.h": {
+    "mtime": 1794147878.6027613,
+    "seen": 1798820484.095075,
+    "ast_hash": "b9d033af38a57f10bb635a610094f83e",
+    "semantic_hash": ""
+  },
+  "VAMeter-Firmware/app/apps/app_waveform/triggers/triggers.cpp": {
+    "mtime": 1794147878.6027613,
+    "seen": 1798820484.0950754,
+    "ast_hash": "8e536e8df75f50ca63434df7b8b339e0",
+    "semantic_hash": ""
+  },
+  "VAMeter-Firmware/app/apps/app_waveform/triggers/triggers.h": {
+    "mtime": 1794147878.6027613,
+    "seen": 1798820484.0950758,
+    "ast_hash": "f3bac9e4033492ac4ee2bc5709b78d4e",
+    "semantic_hash": ""
+  },
+  "VAMeter-Firmware/app/apps/app_waveform/view/config_panel/config_panel.h": {
+    "mtime": 1794147878.6042733,
+    "seen": 1798820484.0950763,
+    "ast_hash": "2d62227e5ee429a37217ff05ce150727",
+    "semantic_hash": ""
+  },
+  "VAMeter-Firmware/app/apps/app_waveform/view/config_panel/configs/record_time.cpp": {
+    "mtime": 1794147878.6057885,
+    "seen": 1798820484.095077,
+    "ast_hash": "4a72b55cd1085280caefbe41bd821d3e",
+    "semantic_hash": ""
+  },
+  "VAMeter-Firmware/app/apps/app_waveform/view/config_panel/configs/threshold.cpp": {
+    "mtime": 1794147878.6057885,
+    "seen": 1798820484.0950773,
+    "ast_hash": "c9edd810d1bcb203f321e442b8bdadf4",
+    "semantic_hash": ""
+  },
+  "VAMeter-Firmware/app/apps/app_waveform/view/config_panel/configs/trigger_mode.cpp": {
+    "mtime": 1794147878.6067927,
+    "seen": 1798820484.0950782,
+    "ast_hash": "05f76b72f817f17fdca95c685bbaeb44",
+    "semantic_hash": ""
+  },
+  "VAMeter-Firmware/app/apps/app_waveform/view/config_panel/panel.cpp": {
+    "mtime": 1794147878.607296,
+    "seen": 1798820484.095079,
+    "ast_hash": "dbefbdbfd38596147a281c6a09aa270f",
+    "semantic_hash": ""
+  },
+  "VAMeter-Firmware/app/apps/app_waveform/view/config_panel/selector.cpp": {
+    "mtime": 1794147878.6078074,
+    "seen": 1798820484.0950794,
+    "ast_hash": "0a0d119054dff8054400b5f266e3ed88",
+    "semantic_hash": ""
+  },
+  "VAMeter-Firmware/app/apps/app_waveform/view/recorder.cpp": {
+    "mtime": 1794147878.6083176,
+    "seen": 1798820484.09508,
+    "ast_hash": "e1c8750befc1d1f816351ccd7bc7dac3",
+    "semantic_hash": ""
+  },
+  "VAMeter-Firmware/app/apps/app_waveform/view/view.h": {
+    "mtime": 1794147878.6088283,
+    "seen": 1798820484.0950804,
+    "ast_hash": "2a2e4db32bb2c416793d63934f748456",
+    "semantic_hash": ""
+  },
+  "VAMeter-Firmware/app/apps/app_waveform/view/waveform.cpp": {
+    "mtime": 1794147878.6093404,
+    "seen": 1798820484.0950809,
+    "ast_hash": "a9b85c5b3516a8fa45492aa1471d7332",
+    "semantic_hash": ""
+  },
+  "VAMeter-Firmware/app/apps/apps.h": {
+    "mtime": 1794147878.6093404,
+    "seen": 1798820484.0950818,
+    "ast_hash": "0af274c9972efd7035810993902064a8",
+    "semantic_hash": ""
+  },
+  "VAMeter-Firmware/app/apps/utils/easter_egg/easter_egg.cpp": {
+    "mtime": 1794147878.6113615,
+    "seen": 1798820484.0950823,
+    "ast_hash": "cc887151dbeb03a8deee620e5316bd86",
+    "semantic_hash": ""
+  },
+  "VAMeter-Firmware/app/apps/utils/easter_egg/easter_egg.h": {
+    "mtime": 1794147878.6118774,
+    "seen": 1798820484.0950828,
+    "ast_hash": "53e074952efa5cd626d2096c1a53b350",
+    "semantic_hash": ""
+  },
+  "VAMeter-Firmware/app/apps/utils/easter_egg/eggs/arkanoid.cpp": {
+    "mtime": 1794147878.6118774,
+    "seen": 1798820484.0950835,
+    "ast_hash": "551954577fbced8758ba0383eed52458",
+    "semantic_hash": ""
+  },
+  "VAMeter-Firmware/app/apps/utils/easter_egg/eggs/floppy.cpp": {
+    "mtime": 1794147878.6118774,
+    "seen": 1798820484.095084,
+    "ast_hash": "59bb3035af2ee578d64da2e85ee7e7f6",
+    "semantic_hash": ""
+  },
+  "VAMeter-Firmware/app/apps/utils/easter_egg/eggs/pang.cpp": {
+    "mtime": 1794147878.6133947,
+    "seen": 1798820484.0950844,
+    "ast_hash": "ad424ca1d06a5fa0c05d8d10fc6ad49c",
+    "semantic_hash": ""
+  },
+  "VAMeter-Firmware/app/apps/utils/easter_egg/eggs/tetris.cpp": {
+    "mtime": 1794147878.613917,
+    "seen": 1798820484.0950851,
+    "ast_hash": "88c62b69807c9e33f0a4e45aee563509",
+    "semantic_hash": ""
+  },
+  "VAMeter-Firmware/app/apps/utils/easter_egg/raylib/raylib.cpp": {
+    "mtime": 1794147878.6144257,
+    "seen": 1798820484.0950856,
+    "ast_hash": "4cac911c15ce9cbc90dfe8ae44d46ba8",
+    "semantic_hash": ""
+  },
+  "VAMeter-Firmware/app/apps/utils/easter_egg/raylib/raylib.h": {
+    "mtime": 1794147878.6144257,
+    "seen": 1798820484.095086,
+    "ast_hash": "ec2024143d6b54872fc56af37dbe66ff",
+    "semantic_hash": ""
+  },
+  "VAMeter-Firmware/app/apps/utils/qrcode/qrcode.cpp": {
+    "mtime": 1794147878.6159334,
+    "seen": 1798820484.0950868,
+    "ast_hash": "786bfb15b879d3e26a3538271ed68b2c",
+    "semantic_hash": ""
+  },
+  "VAMeter-Firmware/app/apps/utils/qrcode/qrcode.h": {
+    "mtime": 1794147878.6159334,
+    "seen": 1798820484.0950873,
+    "ast_hash": "3facfe15b11265ea6cda47fc32a218ca",
+    "semantic_hash": ""
+  },
+  "VAMeter-Firmware/app/apps/utils/qrcode/qrcodegen/qrcodegen.cpp": {
+    "mtime": 1794147878.616938,
+    "seen": 1798820484.0950878,
+    "ast_hash": "9aac7ae21b3b4c5f498d433de94c5d01",
+    "semantic_hash": ""
+  },
+  "VAMeter-Firmware/app/apps/utils/qrcode/qrcodegen/qrcodegen.hpp": {
+    "mtime": 1794147878.616938,
+    "seen": 1798820484.0950885,
+    "ast_hash": "639588f212b99855569303e894c4341a",
+    "semantic_hash": ""
+  },
+  "VAMeter-Firmware/app/apps/utils/system/inputs/button/button.cpp": {
+    "mtime": 1794147878.6189663,
+    "seen": 1798820484.0950892,
+    "ast_hash": "4f1e46147034de91ba3a1026957a75df",
+    "semantic_hash": ""
+  },
+  "VAMeter-Firmware/app/apps/utils/system/inputs/button/button.h": {
+    "mtime": 1794147878.6194787,
+    "seen": 1798820484.0950897,
+    "ast_hash": "e9c1a055dad266cbe230a47746b81c80",
+    "semantic_hash": ""
+  },
+  "VAMeter-Firmware/app/apps/utils/system/inputs/button/m5unified/Button_Class.cpp": {
+    "mtime": 1794147878.6205046,
+    "seen": 1798820484.0950902,
+    "ast_hash": "f790aff339eafcd74d53606836d225f2",
+    "semantic_hash": ""
+  },
+  "VAMeter-Firmware/app/apps/utils/system/inputs/button/m5unified/Button_Class.hpp": {
+    "mtime": 1794147878.6205046,
+    "seen": 1798820484.0950909,
+    "ast_hash": "1055aa37bc0bb6b8b5639f90981c3441",
+    "semantic_hash": ""
+  },
+  "VAMeter-Firmware/app/apps/utils/system/inputs/encoder/encoder.cpp": {
+    "mtime": 1794147878.6215758,
+    "seen": 1798820484.0950913,
+    "ast_hash": "b0796e9e0c1f9af7c2a0bc7cbccdff6e",
+    "semantic_hash": ""
+  },
+  "VAMeter-Firmware/app/apps/utils/system/inputs/encoder/encoder.h": {
+    "mtime": 1794147878.6220875,
+    "seen": 1798820484.0950923,
+    "ast_hash": "f43101d5d002680f8b99b4317aebec50",
+    "semantic_hash": ""
+  },
+  "VAMeter-Firmware/app/apps/utils/system/inputs/inputs.h": {
+    "mtime": 1794147878.6225972,
+    "seen": 1798820484.0950928,
+    "ast_hash": "8bb1c26dafbca4b67a6ac9e9324cfb61",
+    "semantic_hash": ""
+  },
+  "VAMeter-Firmware/app/apps/utils/system/system.h": {
+    "mtime": 1794147878.6225972,
+    "seen": 1798820484.0950935,
+    "ast_hash": "31a3c32315707b34509abf0b3be7e71c",
+    "semantic_hash": ""
+  },
+  "VAMeter-Firmware/app/apps/utils/system/ui/misc/logging_page.cpp": {
+    "mtime": 1794147878.6241057,
+    "seen": 1798820484.095094,
+    "ast_hash": "6ff7b7727fcbe948b101624e304523be",
+    "semantic_hash": ""
+  },
+  "VAMeter-Firmware/app/apps/utils/system/ui/misc/misc.h": {
+    "mtime": 1794147878.6241057,
+    "seen": 1798820484.0950944,
+    "ast_hash": "e4d57093eb70ba1985ea63ed5f4bf64c",
+    "semantic_hash": ""
+  },
+  "VAMeter-Firmware/app/apps/utils/system/ui/misc/notice_page.cpp": {
+    "mtime": 1794147878.6241057,
+    "seen": 1798820484.0950954,
+    "ast_hash": "e3cc1dea56b18333225fc6d2110873b7",
+    "semantic_hash": ""
+  },
+  "VAMeter-Firmware/app/apps/utils/system/ui/notifications/notification_bubble.cpp": {
+    "mtime": 1794147878.625621,
+    "seen": 1798820484.0950959,
+    "ast_hash": "11323e23fd0b864fe7346a07e1fee201",
+    "semantic_hash": ""
+  },
+  "VAMeter-Firmware/app/apps/utils/system/ui/notifications/notification_bubble.h": {
+    "mtime": 1794147878.625621,
+    "seen": 1798820484.0950966,
+    "ast_hash": "cf5ea1eec336fc5f85507446e9ba2a52",
+    "semantic_hash": ""
+  },
+  "VAMeter-Firmware/app/apps/utils/system/ui/select_menu_page/select_menu_page.cpp": {
+    "mtime": 1794147878.6271336,
+    "seen": 1798820484.095097,
+    "ast_hash": "94c53248e231b4f3d55e94e7ccff4514",
+    "semantic_hash": ""
+  },
+  "VAMeter-Firmware/app/apps/utils/system/ui/select_menu_page/select_menu_page.h": {
+    "mtime": 1794147878.627649,
+    "seen": 1798820484.0950978,
+    "ast_hash": "abb28163b3cef3cc48128d0d7b220380",
+    "semantic_hash": ""
+  },
+  "VAMeter-Firmware/app/apps/utils/system/ui/ui.h": {
+    "mtime": 1794147878.6281617,
+    "seen": 1798820484.0950987,
+    "ast_hash": "0a766ec1b90ba6dc67e329f72713b8a0",
+    "semantic_hash": ""
+  },
+  "VAMeter-Firmware/app/apps/utils/system/ui/va_record_viewer/va_record_viewer.cpp": {
+    "mtime": 1794147878.629166,
+    "seen": 1798820484.0950997,
+    "ast_hash": "e9759991a73e706d76586bcbb4186906",
+    "semantic_hash": ""
+  },
+  "VAMeter-Firmware/app/apps/utils/system/ui/va_record_viewer/va_record_viewer.h": {
+    "mtime": 1794147878.6296682,
+    "seen": 1798820484.0951004,
+    "ast_hash": "9eeb05acb3804acb826bdd40bee618b7",
+    "semantic_hash": ""
+  },
+  "VAMeter-Firmware/app/apps/utils/system/ui/wave_progress_bar_page/wave_progress_bar_page.cpp": {
+    "mtime": 1794147878.630687,
+    "seen": 1798820484.0951009,
+    "ast_hash": "c014b38050cba18b9e653343124b36a8",
+    "semantic_hash": ""
+  },
+  "VAMeter-Firmware/app/apps/utils/system/ui/wave_progress_bar_page/wave_progress_bar_page.h": {
+    "mtime": 1794147878.630687,
+    "seen": 1798820484.0951016,
+    "ast_hash": "2c363401be391e92a8cabfd703d59ce7",
+    "semantic_hash": ""
+  },
+  "VAMeter-Firmware/app/assets/assets.cpp": {
+    "mtime": 1794147878.631692,
+    "seen": 1798820484.0951023,
+    "ast_hash": "1b69c7f34e70b1f4376fed25951273f2",
+    "semantic_hash": ""
+  },
+  "VAMeter-Firmware/app/assets/assets.h": {
+    "mtime": 1794147878.6321955,
+    "seen": 1798820484.0951028,
+    "ast_hash": "8ba4f7c35e7b07321bc1bda0315cbcda",
+    "semantic_hash": ""
+  },
+  "VAMeter-Firmware/app/assets/fonts/efontCN_16_subset.cpp": {
+    "mtime": 1794147878.6392584,
+    "seen": 1798820484.0951035,
+    "ast_hash": "a146ddb1c614a11cb6ba555ee22c8f0e",
+    "semantic_hash": ""
+  },
+  "VAMeter-Firmware/app/assets/fonts/efontCN_24_subset.cpp": {
+    "mtime": 1794147878.6402633,
+    "seen": 1798820484.095104,
+    "ast_hash": "a13cb8f900dd32bf276bb4de059dde83",
+    "semantic_hash": ""
+  },
+  "VAMeter-Firmware/app/assets/fonts/efontJA_16_subset.cpp": {
+    "mtime": 1794147878.6407678,
+    "seen": 1798820484.0951045,
+    "ast_hash": "ef31315d98df57f7da5a1fd464ec2db9",
+    "semantic_hash": ""
+  },
+  "VAMeter-Firmware/app/assets/fonts/efontJA_24_subset.cpp": {
+    "mtime": 1794147878.6407678,
+    "seen": 1798820484.0951052,
+    "ast_hash": "dcf4919f05f01e157ceda77aab5db490",
+    "semantic_hash": ""
+  },
+  "VAMeter-Firmware/app/assets/fonts/fonts.h": {
+    "mtime": 1794147878.641773,
+    "seen": 1798820484.095106,
+    "ast_hash": "8c6ebeb9d9687d1faab9565bd078d13a",
+    "semantic_hash": ""
+  },
+  "VAMeter-Firmware/app/assets/fonts/types.h": {
+    "mtime": 1794147878.6422775,
+    "seen": 1798820484.0951064,
+    "ast_hash": "e5f63397293f18ea233626f549ea33cb",
+    "semantic_hash": ""
+  },
+  "VAMeter-Firmware/app/assets/fonts/vlw2h.py": {
+    "mtime": 1794147878.6422775,
+    "seen": 1798820484.0951068,
+    "ast_hash": "ca800758875469b04443c30433553803",
+    "semantic_hash": ""
+  },
+  "VAMeter-Firmware/app/assets/images/app_files/icon_app_files.h": {
+    "mtime": 1794147878.6437933,
+    "seen": 1798820484.0951073,
+    "ast_hash": "c95cdb76942b50459cd4ab9a433b638d",
+    "semantic_hash": ""
+  },
+  "VAMeter-Firmware/app/assets/images/app_launcher/guide_map.h": {
+    "mtime": 1794147878.64632,
+    "seen": 1798820484.095108,
+    "ast_hash": "de0510f867ea04f04fbe498f13c43f05",
+    "semantic_hash": ""
+  },
+  "VAMeter-Firmware/app/assets/images/app_launcher/icon_next.h": {
+    "mtime": 1794147878.646824,
+    "seen": 1798820484.0951085,
+    "ast_hash": "7d91101c6683301bceefd53086e9ace1",
+    "semantic_hash": ""
+  },
+  "VAMeter-Firmware/app/assets/images/app_launcher/vameter_logo.h": {
+    "mtime": 1794147878.646824,
+    "seen": 1798820484.0951092,
+    "ast_hash": "1999ca0e9c7e2e2e3f3576c3dda21987",
+    "semantic_hash": ""
+  },
+  "VAMeter-Firmware/app/assets/images/app_launcher/vameter_logo_light.h": {
+    "mtime": 1794147878.6483362,
+    "seen": 1798820484.0951097,
+    "ast_hash": "b78ed63cc7d04eb24f8f0259f47f97b4",
+    "semantic_hash": ""
+  },
+  "VAMeter-Firmware/app/assets/images/app_power_monitor/icon_app_power_monitor.h": {
+    "mtime": 1794147878.6493561,
+    "seen": 1798820484.0951104,
+    "ast_hash": "9c344738a489ce38fa57c1438fb12fd7",
+    "semantic_hash": ""
+  },
+  "VAMeter-Firmware/app/assets/images/app_power_monitor/panel_app_bus_power.h": {
+    "mtime": 1794147878.6493561,
+    "seen": 1798820484.095111,
+    "ast_hash": "e029309ddf88303cbdb36a02308fd1db",
+    "semantic_hash": ""
+  },
+  "VAMeter-Firmware/app/assets/images/app_power_monitor/panel_app_bus_volt.h": {
+    "mtime": 1794147878.65087,
+    "seen": 1798820484.0951114,
+    "ast_hash": "42de06a886d29c1751fb491d3bf38ee4",
+    "semantic_hash": ""
+  },
+  "VAMeter-Firmware/app/assets/images/app_power_monitor/panel_app_shunt_current.h": {
+    "mtime": 1794147878.6518748,
+    "seen": 1798820484.0951118,
+    "ast_hash": "82facfd50a5b2728825227ce4a84dd7e",
+    "semantic_hash": ""
+  },
+  "VAMeter-Firmware/app/assets/images/app_power_monitor/panel_app_shunt_volt.h": {
+    "mtime": 1794147878.652378,
+    "seen": 1798820484.0951128,
+    "ast_hash": "95f578752f26e820a1ba4fcb5c0c34e2",
+    "semantic_hash": ""
+  },
+  "VAMeter-Firmware/app/assets/images/app_power_monitor/spinner.h": {
+    "mtime": 1794147878.6528893,
+    "seen": 1798820484.0951133,
+    "ast_hash": "4f102f5ef66da0ed8b5ac6a4bd8b416b",
+    "semantic_hash": ""
+  },
+  "VAMeter-Firmware/app/assets/images/app_remote/icon_app_remote.h": {
+    "mtime": 1794147878.6534002,
+    "seen": 1798820484.0951138,
+    "ast_hash": "bcaf567978873257491b24b9d75078a1",
+    "semantic_hash": ""
+  },
+  "VAMeter-Firmware/app/assets/images/app_settings/avatar_forairaaaaa.h": {
+    "mtime": 1794147878.6549122,
+    "seen": 1798820484.0951145,
+    "ast_hash": "13337bee7c7e7c8e3632e0268e8d06d5",
+    "semantic_hash": ""
+  },
+  "VAMeter-Firmware/app/assets/images/app_settings/avatar_gtxyj.h": {
+    "mtime": 1794147878.6549122,
+    "seen": 1798820484.095115,
+    "ast_hash": "86bded51a1e213dfdf37b77157fd7879",
+    "semantic_hash": ""
+  },
+  "VAMeter-Firmware/app/assets/images/app_settings/icon_app_settings.h": {
+    "mtime": 1794147878.655939,
+    "seen": 1798820484.0951157,
+    "ast_hash": "effce80d3afc356053d4adb028958f2d",
+    "semantic_hash": ""
+  },
+  "VAMeter-Firmware/app/assets/images/app_waveform/icon_app_waveform.h": {
+    "mtime": 1794147878.655939,
+    "seen": 1798820484.0951164,
+    "ast_hash": "bf5cb83462311f87402a819aab92c443",
+    "semantic_hash": ""
+  },
+  "VAMeter-Firmware/app/assets/images/app_waveform/panel_app_waveform_a.h": {
+    "mtime": 1794147878.655939,
+    "seen": 1798820484.0951169,
+    "ast_hash": "481fe74c1bac6e83a21faf201884fc00",
+    "semantic_hash": ""
+  },
+  "VAMeter-Firmware/app/assets/images/app_waveform/panel_app_waveform_v.h": {
+    "mtime": 1794147878.6574497,
+    "seen": 1798820484.0951173,
+    "ast_hash": "5ed0d0594aae86d036974324efba99d0",
+    "semantic_hash": ""
+  },
+  "VAMeter-Firmware/app/assets/images/images.h": {
+    "mtime": 1794147878.6574497,
+    "seen": 1798820484.0951178,
+    "ast_hash": "1c2e5e5a13ba3ca970e3928cafe91b43",
+    "semantic_hash": ""
+  },
+  "VAMeter-Firmware/app/assets/images/types.h": {
+    "mtime": 1794147878.6584558,
+    "seen": 1798820484.0951185,
+    "ast_hash": "8ba564ce3798c75c42f28c9d8fbe7747",
+    "semantic_hash": ""
+  },
+  "VAMeter-Firmware/app/assets/localization/localization_2_type.py": {
+    "mtime": 1794147878.6599646,
+    "seen": 1798820484.095119,
+    "ast_hash": "c344c7c56b60de8376a4260d225722c1",
+    "semantic_hash": ""
+  },
+  "VAMeter-Firmware/app/assets/localization/text_pool/text_pool_cn.h": {
+    "mtime": 1794147878.6604683,
+    "seen": 1798820484.0951197,
+    "ast_hash": "bbac9cc532af2872a9c65533fb5f44f3",
+    "semantic_hash": ""
+  },
+  "VAMeter-Firmware/app/assets/localization/text_pool/text_pool_en.h": {
+    "mtime": 1794147878.6614728,
+    "seen": 1798820484.0951204,
+    "ast_hash": "e5a6d858b1df0b650205d5730e010c70",
+    "semantic_hash": ""
+  },
+  "VAMeter-Firmware/app/assets/localization/text_pool/text_pool_jp.h": {
+    "mtime": 1794147878.6614728,
+    "seen": 1798820484.095121,
+    "ast_hash": "e9b4914095e0774df0b1777569d0e8e9",
+    "semantic_hash": ""
+  },
+  "VAMeter-Firmware/app/assets/localization/text_pool/text_pool_map.h": {
+    "mtime": 1794147878.661976,
+    "seen": 1798820484.0951214,
+    "ast_hash": "06f0d979b2566d7af65b8917eb7f467f",
+    "semantic_hash": ""
+  },
+  "VAMeter-Firmware/app/assets/localization/types.h": {
+    "mtime": 1794147878.661976,
+    "seen": 1798820484.0951219,
+    "ast_hash": "5754b47a3de1844800096322ecbef412",
+    "semantic_hash": ""
+  },
+  "VAMeter-Firmware/app/assets/theme/types.h": {
+    "mtime": 1794147878.6634839,
+    "seen": 1798820484.0951223,
+    "ast_hash": "b2b70643284477d50beb31e3d4021b32",
+    "semantic_hash": ""
+  },
+  "VAMeter-Firmware/app/assets/web/types.h": {
+    "mtime": 1794147878.6644866,
+    "seen": 1798820484.0951233,
+    "ast_hash": "20890aa102f42f8a7621c054f97e2c36",
+    "semantic_hash": ""
+  },
+  "VAMeter-Firmware/app/hal/hal.cpp": {
+    "mtime": 1794147878.6660073,
+    "seen": 1798820484.0951238,
+    "ast_hash": "4253526c948452c40e164e5c72ffc181",
+    "semantic_hash": ""
+  },
+  "VAMeter-Firmware/app/hal/hal.h": {
+    "mtime": 1794147878.6660073,
+    "seen": 1798820484.0951242,
+    "ast_hash": "be66dee89ba41072eb1668fa067d9469",
+    "semantic_hash": ""
+  },
+  "VAMeter-Firmware/app/hal/types.h": {
+    "mtime": 1794147878.6675236,
+    "seen": 1798820484.0951247,
+    "ast_hash": "3faf72388eea060a483e16842d09f473",
+    "semantic_hash": ""
+  },
+  "VAMeter-Firmware/app/hal/utils/lgfx_fx/lgfx_fx.cpp": {
+    "mtime": 1794147878.6686003,
+    "seen": 1798820484.0951254,
+    "ast_hash": "96a2a531d84f242e5be15cbe5db5665c",
+    "semantic_hash": ""
+  },
+  "VAMeter-Firmware/app/hal/utils/lgfx_fx/lgfx_fx.h": {
+    "mtime": 1794147878.6686003,
+    "seen": 1798820484.095126,
+    "ast_hash": "0dd6e1643ad6d89d922b0fd23d706fe2",
+    "semantic_hash": ""
+  },
+  "VAMeter-Firmware/fetch_repos.py": {
+    "mtime": 1794147878.6691115,
+    "seen": 1798820484.0951295,
+    "ast_hash": "9bc1ab11c664371e4830c91879611fb5",
+    "semantic_hash": ""
+  },
+  "VAMeter-Firmware/header_replace.sh": {
+    "mtime": 1794147878.6696186,
+    "seen": 1798820484.0951302,
+    "ast_hash": "d2dfff1f5813c3576253ebd376217b08",
+    "semantic_hash": ""
+  },
+  "VAMeter-Firmware/platforms/desktop/LGFX_SDL.cpp": {
+    "mtime": 1794147878.671127,
+    "seen": 1798820484.095131,
+    "ast_hash": "7c76c8e723363c3d84d6f40ff197bfc8",
+    "semantic_hash": ""
+  },
+  "VAMeter-Firmware/platforms/desktop/hal_desktop/hal_desktop.hpp": {
+    "mtime": 1794147878.6721516,
+    "seen": 1798820484.0951314,
+    "ast_hash": "372b0725494c3ac73a7d446e43a3183e",
+    "semantic_hash": ""
+  },
+  "VAMeter-Firmware/platforms/desktop/main.cpp": {
+    "mtime": 1794147878.672665,
+    "seen": 1798820484.0951319,
+    "ast_hash": "1887b635f300ec3b613637c3e16678f5",
+    "semantic_hash": ""
+  },
+  "VAMeter-Firmware/platforms/vameter/flash.sh": {
+    "mtime": 1794147878.6741965,
+    "seen": 1798820484.0951326,
+    "ast_hash": "23deb24d366074bf209210a75542d773",
+    "semantic_hash": ""
+  },
+  "VAMeter-Firmware/platforms/vameter/hotplugSetup.sh": {
+    "mtime": 1794147878.6741965,
+    "seen": 1798820484.095133,
+    "ast_hash": "bc5ab348b14c643773bac14c775c14f7",
+    "semantic_hash": ""
+  },
+  "VAMeter-Firmware/platforms/vameter/main/hal_vameter/components/hal_display.cpp": {
+    "mtime": 1794147878.6772165,
+    "seen": 1798820484.0951338,
+    "ast_hash": "634368fb8078e80537ef6dbe615ce87b",
+    "semantic_hash": ""
+  },
+  "VAMeter-Firmware/platforms/vameter/main/hal_vameter/components/hal_encoder.cpp": {
+    "mtime": 1794147878.6772165,
+    "seen": 1798820484.0951343,
+    "ast_hash": "a721c4b891a137f48afa8808b9a65510",
+    "semantic_hash": ""
+  },
+  "VAMeter-Firmware/platforms/vameter/main/hal_vameter/components/hal_fs.cpp": {
+    "mtime": 1794147878.678223,
+    "seen": 1798820484.095135,
+    "ast_hash": "13065b4311f5178515bd425a08bf948c",
+    "semantic_hash": ""
+  },
+  "VAMeter-Firmware/platforms/vameter/main/hal_vameter/components/hal_gamepad.cpp": {
+    "mtime": 1794147878.6787264,
+    "seen": 1798820484.0951355,
+    "ast_hash": "74ac08c3f5687091e78c5316349f221c",
+    "semantic_hash": ""
+  },
+  "VAMeter-Firmware/platforms/vameter/main/hal_vameter/components/hal_i2c.cpp": {
+    "mtime": 1794147878.6792293,
+    "seen": 1798820484.095136,
+    "ast_hash": "74d866d88a2331c80e239f097c2d8539",
+    "semantic_hash": ""
+  },
+  "VAMeter-Firmware/platforms/vameter/main/hal_vameter/components/hal_network.cpp": {
+    "mtime": 1794147878.6797411,
+    "seen": 1798820484.0951364,
+    "ast_hash": "26d9ae7482ab38a49f5c3b7ee0d977ba",
+    "semantic_hash": ""
+  },
+  "VAMeter-Firmware/platforms/vameter/main/hal_vameter/components/hal_nvs.cpp": {
+    "mtime": 1794147878.6797411,
+    "seen": 1798820484.0951374,
+    "ast_hash": "c1a008fc384cb69e6933d82e29e076ea",
+    "semantic_hash": ""
+  },
+  "VAMeter-Firmware/platforms/vameter/main/hal_vameter/components/hal_ota.cpp": {
+    "mtime": 1794147878.6797411,
+    "seen": 1798820484.0951378,
+    "ast_hash": "770520a7b447432e9fc9138a4bb51ed5",
+    "semantic_hash": ""
+  },
+  "VAMeter-Firmware/platforms/vameter/main/hal_vameter/components/hal_power_monitor.cpp": {
+    "mtime": 1794147878.6797411,
+    "seen": 1798820484.0951383,
+    "ast_hash": "d67df596929ecae5ea9c265d61e59423",
+    "semantic_hash": ""
+  },
+  "VAMeter-Firmware/platforms/vameter/main/hal_vameter/components/hal_speaker.cpp": {
+    "mtime": 1794147878.6812532,
+    "seen": 1798820484.095139,
+    "ast_hash": "d8660dc44197343d14dbc48a063c464d",
+    "semantic_hash": ""
+  },
+  "VAMeter-Firmware/platforms/vameter/main/hal_vameter/components/hal_upload.cpp": {
+    "mtime": 1794147878.6817703,
+    "seen": 1798820484.0951395,
+    "ast_hash": "d3ac00b5bfec507bffe4a6df2969d27e",
+    "semantic_hash": ""
+  },
+  "VAMeter-Firmware/platforms/vameter/main/hal_vameter/components/hal_va_recorder.cpp": {
+    "mtime": 1794147878.6822803,
+    "seen": 1798820484.09514,
+    "ast_hash": "fcf54d699f82da8c32d82aad9ce52ea6",
+    "semantic_hash": ""
+  },
+  "VAMeter-Firmware/platforms/vameter/main/hal_vameter/components/hal_vabase.cpp": {
+    "mtime": 1794147878.6822803,
+    "seen": 1798820484.095141,
+    "ast_hash": "37715dcb3368a593ef3b1d7070b343cd",
+    "semantic_hash": ""
+  },
+  "VAMeter-Firmware/platforms/vameter/main/hal_vameter/components/hal_watch_dog.cpp": {
+    "mtime": 1794147878.6822803,
+    "seen": 1798820484.0951414,
+    "ast_hash": "9f88807f76f8ce2b04b5449f522438cf",
+    "semantic_hash": ""
+  },
+  "VAMeter-Firmware/platforms/vameter/main/hal_vameter/components/hal_web_server.cpp": {
+    "mtime": 1794147878.6822803,
+    "seen": 1798820484.0951421,
+    "ast_hash": "8919cd4f931c460a97db230b3d04b28e",
+    "semantic_hash": ""
+  },
+  "VAMeter-Firmware/platforms/vameter/main/hal_vameter/hal_config.h": {
+    "mtime": 1794147878.6837952,
+    "seen": 1798820484.0951426,
+    "ast_hash": "cdcdbad7c32152c520f4c4d806571f06",
+    "semantic_hash": ""
+  },
+  "VAMeter-Firmware/platforms/vameter/main/hal_vameter/hal_vameter.h": {
+    "mtime": 1794147878.6853032,
+    "seen": 1798820484.0951433,
+    "ast_hash": "f5ffee0137e944ddc6791b659b8fc738",
+    "semantic_hash": ""
+  },
+  "VAMeter-Firmware/platforms/vameter/main/hal_vameter/utils/INA226/src/INA226.cpp": {
+    "mtime": 1794147878.686322,
+    "seen": 1798820484.095144,
+    "ast_hash": "20e770f96ab97499671e0e7da38d97e3",
+    "semantic_hash": ""
+  },
+  "VAMeter-Firmware/platforms/vameter/main/hal_vameter/utils/INA226/src/INA226.h": {
+    "mtime": 1794147878.6878314,
+    "seen": 1798820484.0951445,
+    "ast_hash": "6c54948228ad61da1a6852cb7d2e095e",
+    "semantic_hash": ""
+  },
+  "VAMeter-Firmware/platforms/vameter/main/hal_vameter/utils/simple_ota/simple_ota.c": {
+    "mtime": 1794147878.6888375,
+    "seen": 1798820484.0951452,
+    "ast_hash": "e06d993cd88db467bb582606c6ae7f34",
+    "semantic_hash": ""
+  },
+  "VAMeter-Firmware/platforms/vameter/main/hal_vameter/utils/simple_ota/simple_ota.h": {
+    "mtime": 1794147878.689341,
+    "seen": 1798820484.0951457,
+    "ast_hash": "e430d73f23080bf7cba0c4432a45fe3f",
+    "semantic_hash": ""
+  },
+  "VAMeter-Firmware/platforms/vameter/main/hal_vameter/utils/tusb_msc/tusb_msc.c": {
+    "mtime": 1794147878.6908495,
+    "seen": 1798820484.0951464,
+    "ast_hash": "3a3c693fb62212739949e0c12e547825",
+    "semantic_hash": ""
+  },
+  "VAMeter-Firmware/platforms/vameter/main/hal_vameter/utils/tusb_msc/tusb_msc.h": {
+    "mtime": 1794147878.6908495,
+    "seen": 1798820484.095147,
+    "ast_hash": "20f6e01b32b7ed24093963cbb088b536",
+    "semantic_hash": ""
+  },
+  "VAMeter-Firmware/platforms/vameter/main/hal_vameter/utils/wear_levelling/wear_levelling.c": {
+    "mtime": 1794147878.6918733,
+    "seen": 1798820484.0951476,
+    "ast_hash": "488b167b3c023b5ade818d3762909943",
+    "semantic_hash": ""
+  },
+  "VAMeter-Firmware/platforms/vameter/main/hal_vameter/utils/wear_levelling/wear_levelling.h": {
+    "mtime": 1794147878.6918733,
+    "seen": 1798820484.0951483,
+    "ast_hash": "0d03b30d93ccc3c345a15bcdec49c0e9",
+    "semantic_hash": ""
+  },
+  "VAMeter-Firmware/platforms/vameter/main/hal_vameter/utils/wifi/wifi.c": {
+    "mtime": 1794147878.692388,
+    "seen": 1798820484.0951488,
+    "ast_hash": "1e78957e3a90299100afd07415ecf647",
+    "semantic_hash": ""
+  },
+  "VAMeter-Firmware/platforms/vameter/main/hal_vameter/utils/wifi/wifi.h": {
+    "mtime": 1794147878.6939027,
+    "seen": 1798820484.0951495,
+    "ast_hash": "dd1f92b441be0d2c76330cc166e23d10",
+    "semantic_hash": ""
+  },
+  "VAMeter-Firmware/platforms/vameter/main/idf_component.yml": {
+    "mtime": 1794147878.6939027,
+    "seen": 1798820484.09515,
+    "ast_hash": "b4973b1c95ed4fa97b4735757bffc814",
+    "semantic_hash": ""
+  },
+  "VAMeter-Firmware/platforms/vameter/main/vameter_user_demo.cpp": {
+    "mtime": 1794147878.694909,
+    "seen": 1798820484.0951507,
+    "ast_hash": "58186af81a202cf88bb1412b0c5dfdb7",
+    "semantic_hash": ""
+  },
+  "VAMeter-Firmware/platforms/vameter/merge_firmware.sh": {
+    "mtime": 1794147878.6954136,
+    "seen": 1798820484.0951514,
+    "ast_hash": "3b4af512e50160d482b167a761141dc6",
+    "semantic_hash": ""
+  },
+  "VAMeter-Firmware/platforms/vameter/upload_asset_pool.sh": {
+    "mtime": 1794147878.6969235,
+    "seen": 1798820484.0951521,
+    "ast_hash": "60cd7bb33a71bf0c3ff926f035f1d5b7",
+    "semantic_hash": ""
+  },
+  "VAMeter-Firmware/repos.json": {
+    "mtime": 1794147878.6969235,
+    "seen": 1798820484.0951524,
+    "ast_hash": "79ba2b6ec09925e38286c2d9e66d26f4",
+    "semantic_hash": ""
+  },
+  "analyze_telemetry.py": {
+    "mtime": 1795803344.6089466,
+    "seen": 1798820484.0951538,
+    "ast_hash": "89ab302c7a86480512d7fa58ec4fc55f",
+    "semantic_hash": ""
+  },
+  "analyze_todays_logs.py": {
+    "mtime": 1795803344.6089466,
+    "seen": 1798820484.0951545,
+    "ast_hash": "7b1939755fa3fb402423696441849efe",
+    "semantic_hash": ""
+  },
+  "clamp-meter/main/idf_component.yml": {
+    "mtime": 1796297017.2080193,
+    "seen": 1798820484.0951552,
+    "ast_hash": "338cad0d5fd8e7ed39a7f48da830d4bc",
+    "semantic_hash": ""
+  },
+  "clamp-meter/main/main.c": {
+    "mtime": 1794147878.7030513,
+    "seen": 1798820484.0951557,
+    "ast_hash": "d2d7eeffe3f738e004252d54190f071d",
+    "semantic_hash": ""
+  },
+  "download_logs.py": {
+    "mtime": 1791024733.5350018,
+    "seen": 1798820484.0951562,
+    "ast_hash": "6233c53dd61a49135fbbfa6fa912f8b0",
+    "semantic_hash": ""
+  },
+  "feather-clampmeter/main/idf_component.yml": {
+    "mtime": 1796297017.8090446,
+    "seen": 1798820484.095157,
+    "ast_hash": "338cad0d5fd8e7ed39a7f48da830d4bc",
+    "semantic_hash": ""
+  },
+  "feather-clampmeter/main/main.c": {
+    "mtime": 1793042101.3062236,
+    "seen": 1798820484.0951574,
+    "ast_hash": "240234eb2f2833c715843785583c9be5",
+    "semantic_hash": ""
+  },
+  "m5stack-vameter/app/app.cpp": {
+    "mtime": 1793042101.3284657,
+    "seen": 1798820484.095158,
+    "ast_hash": "7a13f4158e5b7d7061b6216faa7173cc",
+    "semantic_hash": ""
+  },
+  "m5stack-vameter/app/app.h": {
+    "mtime": 1793042101.3284657,
+    "seen": 1798820484.0951586,
+    "ast_hash": "d332c3e18fffc784159ff8195a906fc6",
+    "semantic_hash": ""
+  },
+  "m5stack-vameter/app/apps/app_base_test/app_base_test.cpp": {
+    "mtime": 1793042101.3284657,
+    "seen": 1798820484.095159,
+    "ast_hash": "967cce87014ef0baa740fa13b7899420",
+    "semantic_hash": ""
+  },
+  "m5stack-vameter/app/apps/app_base_test/app_base_test.h": {
+    "mtime": 1793042101.3284657,
+    "seen": 1798820484.0951595,
+    "ast_hash": "251908a2283ad3a19a5944b8c8dc2d0e",
+    "semantic_hash": ""
+  },
+  "m5stack-vameter/app/apps/app_files/app_files.cpp": {
+    "mtime": 1793042101.3299735,
+    "seen": 1798820484.0951602,
+    "ast_hash": "404b5f7ba5af813a68fbf57ef76f68f3",
+    "semantic_hash": ""
+  },
+  "m5stack-vameter/app/apps/app_files/app_files.h": {
+    "mtime": 1793042101.3304918,
+    "seen": 1798820484.0951607,
+    "ast_hash": "3d67d919612862ae308a7c596ef5dbdb",
+    "semantic_hash": ""
+  },
+  "m5stack-vameter/app/apps/app_files/view/msc_mode.cpp": {
+    "mtime": 1793042101.3310006,
+    "seen": 1798820484.0951614,
+    "ast_hash": "66b618dc51f40e5a903cf47ebf469098",
+    "semantic_hash": ""
+  },
+  "m5stack-vameter/app/apps/app_files/view/record_files.cpp": {
+    "mtime": 1793042101.3310006,
+    "seen": 1798820484.0951622,
+    "ast_hash": "277835a5b8569d892941207ef5710202",
+    "semantic_hash": ""
+  },
+  "m5stack-vameter/app/apps/app_files/view/root.cpp": {
+    "mtime": 1793042101.3310006,
+    "seen": 1798820484.0951626,
+    "ast_hash": "aed462056d0587b0ab13bb2ea4eece2f",
+    "semantic_hash": ""
+  },
+  "m5stack-vameter/app/apps/app_files/view/upload_success.cpp": {
+    "mtime": 1793042101.332004,
+    "seen": 1798820484.095163,
+    "ast_hash": "141634812d8f545cecd5c5691e126c30",
+    "semantic_hash": ""
+  },
+  "m5stack-vameter/app/apps/app_generator.py": {
+    "mtime": 1793042101.3325078,
+    "seen": 1798820484.0951636,
+    "ast_hash": "b42bb14cb93151415c4b3ac0eba0916c",
+    "semantic_hash": ""
+  },
+  "m5stack-vameter/app/apps/app_hal_test/app_hal_test.cpp": {
+    "mtime": 1793042101.3335276,
+    "seen": 1798820484.095164,
+    "ast_hash": "8db9f689db5cb1dc943ccb45a9998241",
+    "semantic_hash": ""
+  },
+  "m5stack-vameter/app/apps/app_hal_test/app_hal_test.h": {
+    "mtime": 1793042101.3335276,
+    "seen": 1798820484.095165,
+    "ast_hash": "159e952831d5d89c39313954e67084ae",
+    "semantic_hash": ""
+  },
+  "m5stack-vameter/app/apps/app_launcher/app_launcher.cpp": {
+    "mtime": 1793042101.3335276,
+    "seen": 1798820484.0951655,
+    "ast_hash": "1d916cc047cdc381c16c0903eacce998",
+    "semantic_hash": ""
+  },
+  "m5stack-vameter/app/apps/app_launcher/app_launcher.h": {
+    "mtime": 1793042101.3350413,
+    "seen": 1798820484.0951662,
+    "ast_hash": "4baf2e310223bdc63e74a92165cd3656",
+    "semantic_hash": ""
+  },
+  "m5stack-vameter/app/apps/app_launcher/view/view.cpp": {
+    "mtime": 1793042101.3350413,
+    "seen": 1798820484.0951667,
+    "ast_hash": "a0e3f17b99a9bc2c82fe4fe38b8ad1ca",
+    "semantic_hash": ""
+  },
+  "m5stack-vameter/app/apps/app_launcher/view/view.h": {
+    "mtime": 1793042101.3350413,
+    "seen": 1798820484.0951674,
+    "ast_hash": "f069149d7d7c1b13b52d2abe4b7c3e4f",
+    "semantic_hash": ""
+  },
+  "m5stack-vameter/app/apps/app_power_monitor/app_power_monitor.cpp": {
+    "mtime": 1793042101.3365617,
+    "seen": 1798820484.095168,
+    "ast_hash": "2e633f4a58750039c3ce5794a8c3116d",
+    "semantic_hash": ""
+  },
+  "m5stack-vameter/app/apps/app_power_monitor/app_power_monitor.h": {
+    "mtime": 1793042101.3365617,
+    "seen": 1798820484.0951686,
+    "ast_hash": "a1a1be6af8442269d3b58d0f04cff48d",
+    "semantic_hash": ""
+  },
+  "m5stack-vameter/app/apps/app_power_monitor/view/view.h": {
+    "mtime": 1793042101.3365617,
+    "seen": 1798820484.0951693,
+    "ast_hash": "f8c8562aea8ebb2c72c3261cda2d49b4",
+    "semantic_hash": ""
+  },
+  "m5stack-vameter/app/apps/app_power_monitor/view/view_more_detail.cpp": {
+    "mtime": 1793042101.338078,
+    "seen": 1798820484.0951698,
+    "ast_hash": "f61728dff3f6123a36366609b12fea6e",
+    "semantic_hash": ""
+  },
+  "m5stack-vameter/app/apps/app_power_monitor/view/view_simple_detail.cpp": {
+    "mtime": 1793042101.338078,
+    "seen": 1798820484.0951703,
+    "ast_hash": "9fa8f5faeef87f7b3e710f06337532d4",
+    "semantic_hash": ""
+  },
+  "m5stack-vameter/app/apps/app_power_monitor/view/view_single_data.cpp": {
+    "mtime": 1793042101.338078,
+    "seen": 1798820484.0951707,
+    "ast_hash": "f3893aabee09fb96e54a9cdd15b30e9a",
+    "semantic_hash": ""
+  },
+  "m5stack-vameter/app/apps/app_remote/app_remote.cpp": {
+    "mtime": 1793042101.3395996,
+    "seen": 1798820484.0951717,
+    "ast_hash": "0c1a7e0746be562840990dde01c01bdd",
+    "semantic_hash": ""
+  },
+  "m5stack-vameter/app/apps/app_remote/app_remote.h": {
+    "mtime": 1793042101.3395996,
+    "seen": 1798820484.0951722,
+    "ast_hash": "5caf2d4a56c4ebbf24d095f10a939c0a",
+    "semantic_hash": ""
+  },
+  "m5stack-vameter/app/apps/app_settings/app_settings.cpp": {
+    "mtime": 1793042101.340604,
+    "seen": 1798820484.0951726,
+    "ast_hash": "3d4be9d8069b2ce622cf5297e8d0dab2",
+    "semantic_hash": ""
+  },
+  "m5stack-vameter/app/apps/app_settings/app_settings.h": {
+    "mtime": 1793042101.3451564,
+    "seen": 1798820484.0951734,
+    "ast_hash": "500c14784131d8502f62d05a7083d7f7",
+    "semantic_hash": ""
+  },
+  "m5stack-vameter/app/apps/app_settings/view/about.cpp": {
+    "mtime": 1793042101.34667,
+    "seen": 1798820484.0951738,
+    "ast_hash": "8517282d9b9dc7017a8ff5e7c240e0ad",
+    "semantic_hash": ""
+  },
+  "m5stack-vameter/app/apps/app_settings/view/base_test.cpp": {
+    "mtime": 1793042101.34667,
+    "seen": 1798820484.0951743,
+    "ast_hash": "4719bd5bbe486a6ee62924bc588ad178",
+    "semantic_hash": ""
+  },
+  "m5stack-vameter/app/apps/app_settings/view/buzzer.cpp": {
+    "mtime": 1793042101.34667,
+    "seen": 1798820484.095175,
+    "ast_hash": "dc5b391be9abf2362e560c61778d4ac5",
+    "semantic_hash": ""
+  },
+  "m5stack-vameter/app/apps/app_settings/view/calibration.cpp": {
+    "mtime": 1793042101.3481877,
+    "seen": 1798820484.0951762,
+    "ast_hash": "1ba8317a61564a7d8f5c273e8b76bdeb",
+    "semantic_hash": ""
+  },
+  "m5stack-vameter/app/apps/app_settings/view/display.cpp": {
+    "mtime": 1793042101.3481877,
+    "seen": 1798820484.0951772,
+    "ast_hash": "75275f21782ff63360293fc72927f120",
+    "semantic_hash": ""
+  },
+  "m5stack-vameter/app/apps/app_settings/view/encoder.cpp": {
+    "mtime": 1793042101.3481877,
+    "seen": 1798820484.0951777,
+    "ast_hash": "856597e493e3cab8243decf14246756a",
+    "semantic_hash": ""
+  },
+  "m5stack-vameter/app/apps/app_settings/view/factory_reset.cpp": {
+    "mtime": 1793042101.349705,
+    "seen": 1798820484.0951786,
+    "ast_hash": "0d3ab2725b02feac0fc734beec887c59",
+    "semantic_hash": ""
+  },
+  "m5stack-vameter/app/apps/app_settings/view/language.cpp": {
+    "mtime": 1793042101.3507323,
+    "seen": 1798820484.095179,
+    "ast_hash": "71b9c58db4f2c77f20c9ec8fd11a40fc",
+    "semantic_hash": ""
+  },
+  "m5stack-vameter/app/apps/app_settings/view/network.cpp": {
+    "mtime": 1793042101.351246,
+    "seen": 1798820484.0951796,
+    "ast_hash": "0878460be96548b67ed1912f0a58dd25",
+    "semantic_hash": ""
+  },
+  "m5stack-vameter/app/apps/app_settings/view/ota_upgrade.cpp": {
+    "mtime": 1793042101.351246,
+    "seen": 1798820484.0951803,
+    "ast_hash": "958e93f0269dbb160ce52adc151da38d",
+    "semantic_hash": ""
+  },
+  "m5stack-vameter/app/apps/app_settings/view/recorder.cpp": {
+    "mtime": 1793042101.355836,
+    "seen": 1798820484.0951807,
+    "ast_hash": "a4cb0c8da6cb8748312af0598007a3df",
+    "semantic_hash": ""
+  },
+  "m5stack-vameter/app/apps/app_settings/view/root.cpp": {
+    "mtime": 1793042101.3619542,
+    "seen": 1798820484.0951812,
+    "ast_hash": "8ade48cd32c2111d47a5942c4c7a8240",
+    "semantic_hash": ""
+  },
+  "m5stack-vameter/app/apps/app_settings/view/startup_image.cpp": {
+    "mtime": 1793042101.3619542,
+    "seen": 1798820484.095182,
+    "ast_hash": "f43c5320c602ed7bcace6207a01267a6",
+    "semantic_hash": ""
+  },
+  "m5stack-vameter/app/apps/app_startup_anim/app_startup_anim.cpp": {
+    "mtime": 1793042101.3619542,
+    "seen": 1798820484.0951827,
+    "ast_hash": "42c8add24fae062ac4d3e859340d35ab",
+    "semantic_hash": ""
+  },
+  "m5stack-vameter/app/apps/app_startup_anim/app_startup_anim.h": {
+    "mtime": 1793042101.3634758,
+    "seen": 1798820484.0951831,
+    "ast_hash": "fb32b1f281d70497708709606644e1c8",
+    "semantic_hash": ""
+  },
+  "m5stack-vameter/app/apps/app_template/app_template.cpp": {
+    "mtime": 1793042101.3634758,
+    "seen": 1798820484.0951836,
+    "ast_hash": "4926c50ed4f7a40a70877c7fd7f90bdc",
+    "semantic_hash": ""
+  },
+  "m5stack-vameter/app/apps/app_template/app_template.h": {
+    "mtime": 1793042101.3634758,
+    "seen": 1798820484.095184,
+    "ast_hash": "742388136914b482fe2779c0117c0177",
+    "semantic_hash": ""
+  },
+  "m5stack-vameter/app/apps/app_waveform/app_waveform.cpp": {
+    "mtime": 1793042101.3649907,
+    "seen": 1798820484.0951846,
+    "ast_hash": "a534474227dc8dfe3a7519695ee9c428",
+    "semantic_hash": ""
+  },
+  "m5stack-vameter/app/apps/app_waveform/app_waveform.h": {
+    "mtime": 1793042101.3649907,
+    "seen": 1798820484.0951855,
+    "ast_hash": "b9d033af38a57f10bb635a610094f83e",
+    "semantic_hash": ""
+  },
+  "m5stack-vameter/app/apps/app_waveform/triggers/triggers.cpp": {
+    "mtime": 1793042101.3665109,
+    "seen": 1798820484.095186,
+    "ast_hash": "8e536e8df75f50ca63434df7b8b339e0",
+    "semantic_hash": ""
+  },
+  "m5stack-vameter/app/apps/app_waveform/triggers/triggers.h": {
+    "mtime": 1793042101.3665109,
+    "seen": 1798820484.0951865,
+    "ast_hash": "f3bac9e4033492ac4ee2bc5709b78d4e",
+    "semantic_hash": ""
+  },
+  "m5stack-vameter/app/apps/app_waveform/view/config_panel/config_panel.h": {
+    "mtime": 1793042101.3730612,
+    "seen": 1798820484.095187,
+    "ast_hash": "405c7b1be95f366206ac5f1da82d8029",
+    "semantic_hash": ""
+  },
+  "m5stack-vameter/app/apps/app_waveform/view/config_panel/configs/record_time.cpp": {
+    "mtime": 1793042101.3781033,
+    "seen": 1798820484.0951877,
+    "ast_hash": "c82d23f94cdf0d4b5d314a7afcd79d45",
+    "semantic_hash": ""
+  },
+  "m5stack-vameter/app/apps/app_waveform/view/config_panel/configs/threshold.cpp": {
+    "mtime": 1793042101.3781033,
+    "seen": 1798820484.0951881,
+    "ast_hash": "c9edd810d1bcb203f321e442b8bdadf4",
+    "semantic_hash": ""
+  },
+  "m5stack-vameter/app/apps/app_waveform/view/config_panel/configs/trigger_mode.cpp": {
+    "mtime": 1793042101.3781033,
+    "seen": 1798820484.0951886,
+    "ast_hash": "05f76b72f817f17fdca95c685bbaeb44",
+    "semantic_hash": ""
+  },
+  "m5stack-vameter/app/apps/app_waveform/view/config_panel/panel.cpp": {
+    "mtime": 1793042101.3851578,
+    "seen": 1798820484.0951893,
+    "ast_hash": "439409d9a200e826bc27ae079d78c05c",
+    "semantic_hash": ""
+  },
+  "m5stack-vameter/app/apps/app_waveform/view/config_panel/selector.cpp": {
+    "mtime": 1793042101.3851578,
+    "seen": 1798820484.0951898,
+    "ast_hash": "0a0d119054dff8054400b5f266e3ed88",
+    "semantic_hash": ""
+  },
+  "m5stack-vameter/app/apps/app_waveform/view/recorder.cpp": {
+    "mtime": 1793042101.3896916,
+    "seen": 1798820484.0951905,
+    "ast_hash": "d33d843100a53085cc4f60b420af192a",
+    "semantic_hash": ""
+  },
+  "m5stack-vameter/app/apps/app_waveform/view/view.h": {
+    "mtime": 1793042101.3911967,
+    "seen": 1798820484.0951908,
+    "ast_hash": "2a2e4db32bb2c416793d63934f748456",
+    "semantic_hash": ""
+  },
+  "m5stack-vameter/app/apps/app_waveform/view/waveform.cpp": {
+    "mtime": 1793042101.3911967,
+    "seen": 1798820484.0951915,
+    "ast_hash": "a9b85c5b3516a8fa45492aa1471d7332",
+    "semantic_hash": ""
+  },
+  "m5stack-vameter/app/apps/apps.h": {
+    "mtime": 1793042101.3911967,
+    "seen": 1798820484.0951924,
+    "ast_hash": "0af274c9972efd7035810993902064a8",
+    "semantic_hash": ""
+  },
+  "m5stack-vameter/app/apps/utils/easter_egg/easter_egg.cpp": {
+    "mtime": 1793042101.393224,
+    "seen": 1798820484.095193,
+    "ast_hash": "cc887151dbeb03a8deee620e5316bd86",
+    "semantic_hash": ""
+  },
+  "m5stack-vameter/app/apps/utils/easter_egg/easter_egg.h": {
+    "mtime": 1793042101.393224,
+    "seen": 1798820484.0951934,
+    "ast_hash": "53e074952efa5cd626d2096c1a53b350",
+    "semantic_hash": ""
+  },
+  "m5stack-vameter/app/apps/utils/easter_egg/eggs/arkanoid.cpp": {
+    "mtime": 1793042101.3937342,
+    "seen": 1798820484.095194,
+    "ast_hash": "551954577fbced8758ba0383eed52458",
+    "semantic_hash": ""
+  },
+  "m5stack-vameter/app/apps/utils/easter_egg/eggs/floppy.cpp": {
+    "mtime": 1793042101.3937342,
+    "seen": 1798820484.0951946,
+    "ast_hash": "59bb3035af2ee578d64da2e85ee7e7f6",
+    "semantic_hash": ""
+  },
+  "m5stack-vameter/app/apps/utils/easter_egg/eggs/pang.cpp": {
+    "mtime": 1793042101.3952436,
+    "seen": 1798820484.0951953,
+    "ast_hash": "ad424ca1d06a5fa0c05d8d10fc6ad49c",
+    "semantic_hash": ""
+  },
+  "m5stack-vameter/app/apps/utils/easter_egg/eggs/tetris.cpp": {
+    "mtime": 1793042101.3952436,
+    "seen": 1798820484.095196,
+    "ast_hash": "88c62b69807c9e33f0a4e45aee563509",
+    "semantic_hash": ""
+  },
+  "m5stack-vameter/app/apps/utils/easter_egg/raylib/raylib.cpp": {
+    "mtime": 1793042101.3967557,
+    "seen": 1798820484.0951967,
+    "ast_hash": "4cac911c15ce9cbc90dfe8ae44d46ba8",
+    "semantic_hash": ""
+  },
+  "m5stack-vameter/app/apps/utils/easter_egg/raylib/raylib.h": {
+    "mtime": 1793042101.3967557,
+    "seen": 1798820484.0951972,
+    "ast_hash": "ec2024143d6b54872fc56af37dbe66ff",
+    "semantic_hash": ""
+  },
+  "m5stack-vameter/app/apps/utils/qrcode/qrcode.cpp": {
+    "mtime": 1793042101.3979967,
+    "seen": 1798820484.0951977,
+    "ast_hash": "786bfb15b879d3e26a3538271ed68b2c",
+    "semantic_hash": ""
+  },
+  "m5stack-vameter/app/apps/utils/qrcode/qrcode.h": {
+    "mtime": 1793042101.3979967,
+    "seen": 1798820484.0951982,
+    "ast_hash": "3facfe15b11265ea6cda47fc32a218ca",
+    "semantic_hash": ""
+  },
+  "m5stack-vameter/app/apps/utils/qrcode/qrcodegen/qrcodegen.cpp": {
+    "mtime": 1793042101.3989997,
+    "seen": 1798820484.0951986,
+    "ast_hash": "9aac7ae21b3b4c5f498d433de94c5d01",
+    "semantic_hash": ""
+  },
+  "m5stack-vameter/app/apps/utils/qrcode/qrcodegen/qrcodegen.hpp": {
+    "mtime": 1793042101.3995032,
+    "seen": 1798820484.0951996,
+    "ast_hash": "639588f212b99855569303e894c4341a",
+    "semantic_hash": ""
+  },
+  "m5stack-vameter/app/apps/utils/system/inputs/button/button.cpp": {
+    "mtime": 1793042101.4005282,
+    "seen": 1798820484.0952,
+    "ast_hash": "4f1e46147034de91ba3a1026957a75df",
+    "semantic_hash": ""
+  },
+  "m5stack-vameter/app/apps/utils/system/inputs/button/button.h": {
+    "mtime": 1793042101.4005282,
+    "seen": 1798820484.0952005,
+    "ast_hash": "e9c1a055dad266cbe230a47746b81c80",
+    "semantic_hash": ""
+  },
+  "m5stack-vameter/app/apps/utils/system/inputs/button/m5unified/Button_Class.cpp": {
+    "mtime": 1793042101.4015317,
+    "seen": 1798820484.095201,
+    "ast_hash": "f790aff339eafcd74d53606836d225f2",
+    "semantic_hash": ""
+  },
+  "m5stack-vameter/app/apps/utils/system/inputs/button/m5unified/Button_Class.hpp": {
+    "mtime": 1793042101.402034,
+    "seen": 1798820484.0952017,
+    "ast_hash": "1055aa37bc0bb6b8b5639f90981c3441",
+    "semantic_hash": ""
+  },
+  "m5stack-vameter/app/apps/utils/system/inputs/encoder/encoder.cpp": {
+    "mtime": 1793042101.402034,
+    "seen": 1798820484.0952022,
+    "ast_hash": "b0796e9e0c1f9af7c2a0bc7cbccdff6e",
+    "semantic_hash": ""
+  },
+  "m5stack-vameter/app/apps/utils/system/inputs/encoder/encoder.h": {
+    "mtime": 1793042101.4030378,
+    "seen": 1798820484.095203,
+    "ast_hash": "f43101d5d002680f8b99b4317aebec50",
+    "semantic_hash": ""
+  },
+  "m5stack-vameter/app/apps/utils/system/inputs/inputs.h": {
+    "mtime": 1793042101.4035416,
+    "seen": 1798820484.0952034,
+    "ast_hash": "8bb1c26dafbca4b67a6ac9e9324cfb61",
+    "semantic_hash": ""
+  },
+  "m5stack-vameter/app/apps/utils/system/system.h": {
+    "mtime": 1793042101.4035416,
+    "seen": 1798820484.0952039,
+    "ast_hash": "31a3c32315707b34509abf0b3be7e71c",
+    "semantic_hash": ""
+  },
+  "m5stack-vameter/app/apps/utils/system/ui/misc/logging_page.cpp": {
+    "mtime": 1793042101.4035416,
+    "seen": 1798820484.0952046,
+    "ast_hash": "6ff7b7727fcbe948b101624e304523be",
+    "semantic_hash": ""
+  },
+  "m5stack-vameter/app/apps/utils/system/ui/misc/misc.h": {
+    "mtime": 1793042101.4050524,
+    "seen": 1798820484.095205,
+    "ast_hash": "e4d57093eb70ba1985ea63ed5f4bf64c",
+    "semantic_hash": ""
+  },
+  "m5stack-vameter/app/apps/utils/system/ui/misc/notice_page.cpp": {
+    "mtime": 1793042101.4050524,
+    "seen": 1798820484.0952055,
+    "ast_hash": "e3cc1dea56b18333225fc6d2110873b7",
+    "semantic_hash": ""
+  },
+  "m5stack-vameter/app/apps/utils/system/ui/notifications/notification_bubble.cpp": {
+    "mtime": 1793042101.4050524,
+    "seen": 1798820484.0952063,
+    "ast_hash": "11323e23fd0b864fe7346a07e1fee201",
+    "semantic_hash": ""
+  },
+  "m5stack-vameter/app/apps/utils/system/ui/notifications/notification_bubble.h": {
+    "mtime": 1793042101.4065778,
+    "seen": 1798820484.0952077,
+    "ast_hash": "cf5ea1eec336fc5f85507446e9ba2a52",
+    "semantic_hash": ""
+  },
+  "m5stack-vameter/app/apps/utils/system/ui/select_menu_page/select_menu_page.cpp": {
+    "mtime": 1793042101.4065778,
+    "seen": 1798820484.0952082,
+    "ast_hash": "94c53248e231b4f3d55e94e7ccff4514",
+    "semantic_hash": ""
+  },
+  "m5stack-vameter/app/apps/utils/system/ui/select_menu_page/select_menu_page.h": {
+    "mtime": 1793042101.4065778,
+    "seen": 1798820484.095209,
+    "ast_hash": "abb28163b3cef3cc48128d0d7b220380",
+    "semantic_hash": ""
+  },
+  "m5stack-vameter/app/apps/utils/system/ui/ui.h": {
+    "mtime": 1793042101.4065778,
+    "seen": 1798820484.0952098,
+    "ast_hash": "0a766ec1b90ba6dc67e329f72713b8a0",
+    "semantic_hash": ""
+  },
+  "m5stack-vameter/app/apps/utils/system/ui/va_record_viewer/va_record_viewer.cpp": {
+    "mtime": 1793042101.4080994,
+    "seen": 1798820484.0952106,
+    "ast_hash": "e9759991a73e706d76586bcbb4186906",
+    "semantic_hash": ""
+  },
+  "m5stack-vameter/app/apps/utils/system/ui/va_record_viewer/va_record_viewer.h": {
+    "mtime": 1793042101.4080994,
+    "seen": 1798820484.095211,
+    "ast_hash": "9eeb05acb3804acb826bdd40bee618b7",
+    "semantic_hash": ""
+  },
+  "m5stack-vameter/app/apps/utils/system/ui/wave_progress_bar_page/wave_progress_bar_page.cpp": {
+    "mtime": 1793042101.409612,
+    "seen": 1798820484.0952117,
+    "ast_hash": "c014b38050cba18b9e653343124b36a8",
+    "semantic_hash": ""
+  },
+  "m5stack-vameter/app/apps/utils/system/ui/wave_progress_bar_page/wave_progress_bar_page.h": {
+    "mtime": 1793042101.409612,
+    "seen": 1798820484.0952125,
+    "ast_hash": "2c363401be391e92a8cabfd703d59ce7",
+    "semantic_hash": ""
+  },
+  "m5stack-vameter/app/assets/assets.cpp": {
+    "mtime": 1793042101.4106152,
+    "seen": 1798820484.0952134,
+    "ast_hash": "1b69c7f34e70b1f4376fed25951273f2",
+    "semantic_hash": ""
+  },
+  "m5stack-vameter/app/assets/assets.h": {
+    "mtime": 1793042101.4106152,
+    "seen": 1798820484.0952141,
+    "ast_hash": "8ba4f7c35e7b07321bc1bda0315cbcda",
+    "semantic_hash": ""
+  },
+  "m5stack-vameter/app/assets/fonts/efontCN_16_subset.cpp": {
+    "mtime": 1793042101.4166884,
+    "seen": 1798820484.0952146,
+    "ast_hash": "a146ddb1c614a11cb6ba555ee22c8f0e",
+    "semantic_hash": ""
+  },
+  "m5stack-vameter/app/assets/fonts/efontCN_24_subset.cpp": {
+    "mtime": 1793042101.4182842,
+    "seen": 1798820484.0952153,
+    "ast_hash": "a13cb8f900dd32bf276bb4de059dde83",
+    "semantic_hash": ""
+  },
+  "m5stack-vameter/app/assets/fonts/efontJA_16_subset.cpp": {
+    "mtime": 1793042101.4182842,
+    "seen": 1798820484.095216,
+    "ast_hash": "ef31315d98df57f7da5a1fd464ec2db9",
+    "semantic_hash": ""
+  },
+  "m5stack-vameter/app/assets/fonts/efontJA_24_subset.cpp": {
+    "mtime": 1793042101.4197962,
+    "seen": 1798820484.0952168,
+    "ast_hash": "dcf4919f05f01e157ceda77aab5db490",
+    "semantic_hash": ""
+  },
+  "m5stack-vameter/app/assets/fonts/fonts.h": {
+    "mtime": 1793042101.4203107,
+    "seen": 1798820484.0952175,
+    "ast_hash": "8c6ebeb9d9687d1faab9565bd078d13a",
+    "semantic_hash": ""
+  },
+  "m5stack-vameter/app/assets/fonts/types.h": {
+    "mtime": 1793042101.4208207,
+    "seen": 1798820484.095218,
+    "ast_hash": "e5f63397293f18ea233626f549ea33cb",
+    "semantic_hash": ""
+  },
+  "m5stack-vameter/app/assets/fonts/vlw2h.py": {
+    "mtime": 1793042101.4208207,
+    "seen": 1798820484.0952187,
+    "ast_hash": "ca800758875469b04443c30433553803",
+    "semantic_hash": ""
+  },
+  "m5stack-vameter/app/assets/images/app_files/icon_app_files.h": {
+    "mtime": 1793042101.4223342,
+    "seen": 1798820484.0952194,
+    "ast_hash": "c95cdb76942b50459cd4ab9a433b638d",
+    "semantic_hash": ""
+  },
+  "m5stack-vameter/app/assets/images/app_launcher/guide_map.h": {
+    "mtime": 1793042101.4238408,
+    "seen": 1798820484.0952199,
+    "ast_hash": "de0510f867ea04f04fbe498f13c43f05",
+    "semantic_hash": ""
+  },
+  "m5stack-vameter/app/assets/images/app_launcher/icon_next.h": {
+    "mtime": 1793042101.4253516,
+    "seen": 1798820484.0952208,
+    "ast_hash": "7d91101c6683301bceefd53086e9ace1",
+    "semantic_hash": ""
+  },
+  "m5stack-vameter/app/assets/images/app_launcher/vameter_logo.h": {
+    "mtime": 1793042101.4253516,
+    "seen": 1798820484.0952213,
+    "ast_hash": "1999ca0e9c7e2e2e3f3576c3dda21987",
+    "semantic_hash": ""
+  },
+  "m5stack-vameter/app/assets/images/app_launcher/vameter_logo_light.h": {
+    "mtime": 1793042101.4268713,
+    "seen": 1798820484.095222,
+    "ast_hash": "b78ed63cc7d04eb24f8f0259f47f97b4",
+    "semantic_hash": ""
+  },
+  "m5stack-vameter/app/assets/images/app_power_monitor/icon_app_power_monitor.h": {
+    "mtime": 1793042101.4278753,
+    "seen": 1798820484.0952227,
+    "ast_hash": "9c344738a489ce38fa57c1438fb12fd7",
+    "semantic_hash": ""
+  },
+  "m5stack-vameter/app/assets/images/app_power_monitor/panel_app_bus_power.h": {
+    "mtime": 1793042101.4283776,
+    "seen": 1798820484.0952232,
+    "ast_hash": "e029309ddf88303cbdb36a02308fd1db",
+    "semantic_hash": ""
+  },
+  "m5stack-vameter/app/assets/images/app_power_monitor/panel_app_bus_volt.h": {
+    "mtime": 1793042101.4283776,
+    "seen": 1798820484.0952241,
+    "ast_hash": "42de06a886d29c1751fb491d3bf38ee4",
+    "semantic_hash": ""
+  },
+  "m5stack-vameter/app/assets/images/app_power_monitor/panel_app_shunt_current.h": {
+    "mtime": 1793042101.4309127,
+    "seen": 1798820484.0952246,
+    "ast_hash": "82facfd50a5b2728825227ce4a84dd7e",
+    "semantic_hash": ""
+  },
+  "m5stack-vameter/app/assets/images/app_power_monitor/panel_app_shunt_volt.h": {
+    "mtime": 1793042101.4309127,
+    "seen": 1798820484.0952253,
+    "ast_hash": "95f578752f26e820a1ba4fcb5c0c34e2",
+    "semantic_hash": ""
+  },
+  "m5stack-vameter/app/assets/images/app_power_monitor/spinner.h": {
+    "mtime": 1793042101.4309127,
+    "seen": 1798820484.095226,
+    "ast_hash": "4f102f5ef66da0ed8b5ac6a4bd8b416b",
+    "semantic_hash": ""
+  },
+  "m5stack-vameter/app/assets/images/app_remote/icon_app_remote.h": {
+    "mtime": 1793042101.4324272,
+    "seen": 1798820484.0952265,
+    "ast_hash": "bcaf567978873257491b24b9d75078a1",
+    "semantic_hash": ""
+  },
+  "m5stack-vameter/app/assets/images/app_settings/avatar_forairaaaaa.h": {
+    "mtime": 1793042101.433432,
+    "seen": 1798820484.0952275,
+    "ast_hash": "13337bee7c7e7c8e3632e0268e8d06d5",
+    "semantic_hash": ""
+  },
+  "m5stack-vameter/app/assets/images/app_settings/avatar_gtxyj.h": {
+    "mtime": 1793042101.4339352,
+    "seen": 1798820484.095228,
+    "ast_hash": "86bded51a1e213dfdf37b77157fd7879",
+    "semantic_hash": ""
+  },
+  "m5stack-vameter/app/assets/images/app_settings/icon_app_settings.h": {
+    "mtime": 1793042101.4339352,
+    "seen": 1798820484.0952284,
+    "ast_hash": "effce80d3afc356053d4adb028958f2d",
+    "semantic_hash": ""
+  },
+  "m5stack-vameter/app/assets/images/app_waveform/icon_app_waveform.h": {
+    "mtime": 1793042101.435444,
+    "seen": 1798820484.095229,
+    "ast_hash": "bf5cb83462311f87402a819aab92c443",
+    "semantic_hash": ""
+  },
+  "m5stack-vameter/app/assets/images/app_waveform/panel_app_waveform_a.h": {
+    "mtime": 1793042101.435444,
+    "seen": 1798820484.0952296,
+    "ast_hash": "481fe74c1bac6e83a21faf201884fc00",
+    "semantic_hash": ""
+  },
+  "m5stack-vameter/app/assets/images/app_waveform/panel_app_waveform_v.h": {
+    "mtime": 1793042101.435444,
+    "seen": 1798820484.09523,
+    "ast_hash": "5ed0d0594aae86d036974324efba99d0",
+    "semantic_hash": ""
+  },
+  "m5stack-vameter/app/assets/images/images.h": {
+    "mtime": 1793042101.4369571,
+    "seen": 1798820484.0952308,
+    "ast_hash": "1c2e5e5a13ba3ca970e3928cafe91b43",
+    "semantic_hash": ""
+  },
+  "m5stack-vameter/app/assets/images/types.h": {
+    "mtime": 1793042101.4369571,
+    "seen": 1798820484.0952315,
+    "ast_hash": "8ba564ce3798c75c42f28c9d8fbe7747",
+    "semantic_hash": ""
+  },
+  "m5stack-vameter/app/assets/localization/localization_2_type.py": {
+    "mtime": 1793042101.4384646,
+    "seen": 1798820484.095232,
+    "ast_hash": "c344c7c56b60de8376a4260d225722c1",
+    "semantic_hash": ""
+  },
+  "m5stack-vameter/app/assets/localization/text_pool/text_pool_cn.h": {
+    "mtime": 1793042101.4384646,
+    "seen": 1798820484.0952325,
+    "ast_hash": "bbac9cc532af2872a9c65533fb5f44f3",
+    "semantic_hash": ""
+  },
+  "m5stack-vameter/app/assets/localization/text_pool/text_pool_en.h": {
+    "mtime": 1793042101.4384646,
+    "seen": 1798820484.095233,
+    "ast_hash": "e5a6d858b1df0b650205d5730e010c70",
+    "semantic_hash": ""
+  },
+  "m5stack-vameter/app/assets/localization/text_pool/text_pool_jp.h": {
+    "mtime": 1793042101.4399781,
+    "seen": 1798820484.0952337,
+    "ast_hash": "e9b4914095e0774df0b1777569d0e8e9",
+    "semantic_hash": ""
+  },
+  "m5stack-vameter/app/assets/localization/text_pool/text_pool_map.h": {
+    "mtime": 1793042101.4405005,
+    "seen": 1798820484.0952344,
+    "ast_hash": "06f0d979b2566d7af65b8917eb7f467f",
+    "semantic_hash": ""
+  },
+  "m5stack-vameter/app/assets/localization/types.h": {
+    "mtime": 1793042101.4410098,
+    "seen": 1798820484.0952349,
+    "ast_hash": "5754b47a3de1844800096322ecbef412",
+    "semantic_hash": ""
+  },
+  "m5stack-vameter/app/assets/theme/types.h": {
+    "mtime": 1793042101.4410098,
+    "seen": 1798820484.0952363,
+    "ast_hash": "b2b70643284477d50beb31e3d4021b32",
+    "semantic_hash": ""
+  },
+  "m5stack-vameter/app/assets/web/types.h": {
+    "mtime": 1793042101.4435556,
+    "seen": 1798820484.0952368,
+    "ast_hash": "20890aa102f42f8a7621c054f97e2c36",
+    "semantic_hash": ""
+  },
+  "m5stack-vameter/app/hal/hal.cpp": {
+    "mtime": 1793042101.444582,
+    "seen": 1798820484.0952375,
+    "ast_hash": "4253526c948452c40e164e5c72ffc181",
+    "semantic_hash": ""
+  },
+  "m5stack-vameter/app/hal/hal.h": {
+    "mtime": 1793042101.4450943,
+    "seen": 1798820484.0952382,
+    "ast_hash": "be66dee89ba41072eb1668fa067d9469",
+    "semantic_hash": ""
+  },
+  "m5stack-vameter/app/hal/types.h": {
+    "mtime": 1793042101.45116,
+    "seen": 1798820484.095239,
+    "ast_hash": "833ccd0d7c8cf82099a0b111cce07113",
+    "semantic_hash": ""
+  },
+  "m5stack-vameter/app/hal/utils/lgfx_fx/lgfx_fx.cpp": {
+    "mtime": 1793042101.4521866,
+    "seen": 1798820484.0952394,
+    "ast_hash": "96a2a531d84f242e5be15cbe5db5665c",
+    "semantic_hash": ""
+  },
+  "m5stack-vameter/app/hal/utils/lgfx_fx/lgfx_fx.h": {
+    "mtime": 1793042101.4521866,
+    "seen": 1798820484.09524,
+    "ast_hash": "0dd6e1643ad6d89d922b0fd23d706fe2",
+    "semantic_hash": ""
+  },
+  "m5stack-vameter/fetch_repos.py": {
+    "mtime": 1793042101.4521866,
+    "seen": 1798820484.0952406,
+    "ast_hash": "9bc1ab11c664371e4830c91879611fb5",
+    "semantic_hash": ""
+  },
+  "m5stack-vameter/header_replace.sh": {
+    "mtime": 1793042101.45319,
+    "seen": 1798820484.0952413,
+    "ast_hash": "d2dfff1f5813c3576253ebd376217b08",
+    "semantic_hash": ""
+  },
+  "m5stack-vameter/platforms/desktop/LGFX_SDL.cpp": {
+    "mtime": 1793042101.4552276,
+    "seen": 1798820484.0952418,
+    "ast_hash": "7c76c8e723363c3d84d6f40ff197bfc8",
+    "semantic_hash": ""
+  },
+  "m5stack-vameter/platforms/desktop/hal_desktop/hal_desktop.hpp": {
+    "mtime": 1793042101.4557354,
+    "seen": 1798820484.0952425,
+    "ast_hash": "372b0725494c3ac73a7d446e43a3183e",
+    "semantic_hash": ""
+  },
+  "m5stack-vameter/platforms/desktop/main.cpp": {
+    "mtime": 1793042101.4557354,
+    "seen": 1798820484.095243,
+    "ast_hash": "1887b635f300ec3b613637c3e16678f5",
+    "semantic_hash": ""
+  },
+  "m5stack-vameter/platforms/vameter/flash.sh": {
+    "mtime": 1793042101.4648547,
+    "seen": 1798820484.0952435,
+    "ast_hash": "23deb24d366074bf209210a75542d773",
+    "semantic_hash": ""
+  },
+  "m5stack-vameter/platforms/vameter/hotplugSetup.sh": {
+    "mtime": 1793042101.4653645,
+    "seen": 1798820484.095244,
+    "ast_hash": "bc5ab348b14c643773bac14c775c14f7",
+    "semantic_hash": ""
+  },
+  "m5stack-vameter/platforms/vameter/main/hal_vameter/components/hal_display.cpp": {
+    "mtime": 1793042101.466888,
+    "seen": 1798820484.095245,
+    "ast_hash": "634368fb8078e80537ef6dbe615ce87b",
+    "semantic_hash": ""
+  },
+  "m5stack-vameter/platforms/vameter/main/hal_vameter/components/hal_encoder.cpp": {
+    "mtime": 1793042101.4673915,
+    "seen": 1798820484.0952454,
+    "ast_hash": "a721c4b891a137f48afa8808b9a65510",
+    "semantic_hash": ""
+  },
+  "m5stack-vameter/platforms/vameter/main/hal_vameter/components/hal_fs.cpp": {
+    "mtime": 1793042101.47345,
+    "seen": 1798820484.0952458,
+    "ast_hash": "f9083d25ece6428fde69397b98160b2e",
+    "semantic_hash": ""
+  },
+  "m5stack-vameter/platforms/vameter/main/hal_vameter/components/hal_gamepad.cpp": {
+    "mtime": 1793042101.47345,
+    "seen": 1798820484.0952463,
+    "ast_hash": "74ac08c3f5687091e78c5316349f221c",
+    "semantic_hash": ""
+  },
+  "m5stack-vameter/platforms/vameter/main/hal_vameter/components/hal_i2c.cpp": {
+    "mtime": 1793042101.4749568,
+    "seen": 1798820484.095247,
+    "ast_hash": "74d866d88a2331c80e239f097c2d8539",
+    "semantic_hash": ""
+  },
+  "m5stack-vameter/platforms/vameter/main/hal_vameter/components/hal_network.cpp": {
+    "mtime": 1793042101.4749568,
+    "seen": 1798820484.0952475,
+    "ast_hash": "26d9ae7482ab38a49f5c3b7ee0d977ba",
+    "semantic_hash": ""
+  },
+  "m5stack-vameter/platforms/vameter/main/hal_vameter/components/hal_nvs.cpp": {
+    "mtime": 1793042101.481006,
+    "seen": 1798820484.0952482,
+    "ast_hash": "b6e5d434ca634eea2a3f60dc5eee5f41",
+    "semantic_hash": ""
+  },
+  "m5stack-vameter/platforms/vameter/main/hal_vameter/components/hal_ota.cpp": {
+    "mtime": 1793042101.481006,
+    "seen": 1798820484.0952487,
+    "ast_hash": "770520a7b447432e9fc9138a4bb51ed5",
+    "semantic_hash": ""
+  },
+  "m5stack-vameter/platforms/vameter/main/hal_vameter/components/hal_power_monitor.cpp": {
+    "mtime": 1793042101.481006,
+    "seen": 1798820484.0952494,
+    "ast_hash": "d67df596929ecae5ea9c265d61e59423",
+    "semantic_hash": ""
+  },
+  "m5stack-vameter/platforms/vameter/main/hal_vameter/components/hal_speaker.cpp": {
+    "mtime": 1793042101.4825184,
+    "seen": 1798820484.09525,
+    "ast_hash": "d8660dc44197343d14dbc48a063c464d",
+    "semantic_hash": ""
+  },
+  "m5stack-vameter/platforms/vameter/main/hal_vameter/components/hal_upload.cpp": {
+    "mtime": 1793042101.4835596,
+    "seen": 1798820484.0952504,
+    "ast_hash": "d3ac00b5bfec507bffe4a6df2969d27e",
+    "semantic_hash": ""
+  },
+  "m5stack-vameter/platforms/vameter/main/hal_vameter/components/hal_va_recorder.cpp": {
+    "mtime": 1793042101.4896138,
+    "seen": 1798820484.0952508,
+    "ast_hash": "2aba61459a15875e245a6e3ac0fe6857",
+    "semantic_hash": ""
+  },
+  "m5stack-vameter/platforms/vameter/main/hal_vameter/components/hal_vabase.cpp": {
+    "mtime": 1793042101.4906168,
+    "seen": 1798820484.0952518,
+    "ast_hash": "37715dcb3368a593ef3b1d7070b343cd",
+    "semantic_hash": ""
+  },
+  "m5stack-vameter/platforms/vameter/main/hal_vameter/components/hal_watch_dog.cpp": {
+    "mtime": 1793042101.4911199,
+    "seen": 1798820484.0952523,
+    "ast_hash": "9f88807f76f8ce2b04b5449f522438cf",
+    "semantic_hash": ""
+  },
+  "m5stack-vameter/platforms/vameter/main/hal_vameter/components/hal_web_server.cpp": {
+    "mtime": 1793042101.4916303,
+    "seen": 1798820484.0952528,
+    "ast_hash": "8919cd4f931c460a97db230b3d04b28e",
+    "semantic_hash": ""
+  },
+  "m5stack-vameter/platforms/vameter/main/hal_vameter/hal_config.h": {
+    "mtime": 1793042101.4921453,
+    "seen": 1798820484.0952532,
+    "ast_hash": "cdcdbad7c32152c520f4c4d806571f06",
+    "semantic_hash": ""
+  },
+  "m5stack-vameter/platforms/vameter/main/hal_vameter/hal_vameter.h": {
+    "mtime": 1793042101.4921453,
+    "seen": 1798820484.0952537,
+    "ast_hash": "f5ffee0137e944ddc6791b659b8fc738",
+    "semantic_hash": ""
+  },
+  "m5stack-vameter/platforms/vameter/main/hal_vameter/utils/INA226/src/INA226.cpp": {
+    "mtime": 1793042101.495162,
+    "seen": 1798820484.0952544,
+    "ast_hash": "20e770f96ab97499671e0e7da38d97e3",
+    "semantic_hash": ""
+  },
+  "m5stack-vameter/platforms/vameter/main/hal_vameter/utils/INA226/src/INA226.h": {
+    "mtime": 1793042101.495162,
+    "seen": 1798820484.0952559,
+    "ast_hash": "6c54948228ad61da1a6852cb7d2e095e",
+    "semantic_hash": ""
+  },
+  "m5stack-vameter/platforms/vameter/main/hal_vameter/utils/simple_ota/simple_ota.c": {
+    "mtime": 1793042101.495162,
+    "seen": 1798820484.0952563,
+    "ast_hash": "e06d993cd88db467bb582606c6ae7f34",
+    "semantic_hash": ""
+  },
+  "m5stack-vameter/platforms/vameter/main/hal_vameter/utils/simple_ota/simple_ota.h": {
+    "mtime": 1793042101.4966798,
+    "seen": 1798820484.0952568,
+    "ast_hash": "e430d73f23080bf7cba0c4432a45fe3f",
+    "semantic_hash": ""
+  },
+  "m5stack-vameter/platforms/vameter/main/hal_vameter/utils/tusb_msc/tusb_msc.c": {
+    "mtime": 1793042101.4966798,
+    "seen": 1798820484.0952575,
+    "ast_hash": "3a3c693fb62212739949e0c12e547825",
+    "semantic_hash": ""
+  },
+  "m5stack-vameter/platforms/vameter/main/hal_vameter/utils/tusb_msc/tusb_msc.h": {
+    "mtime": 1793042101.4966798,
+    "seen": 1798820484.095258,
+    "ast_hash": "20f6e01b32b7ed24093963cbb088b536",
+    "semantic_hash": ""
+  },
+  "m5stack-vameter/platforms/vameter/main/hal_vameter/utils/wear_levelling/wear_levelling.c": {
+    "mtime": 1793042101.498202,
+    "seen": 1798820484.0952587,
+    "ast_hash": "488b167b3c023b5ade818d3762909943",
+    "semantic_hash": ""
+  },
+  "m5stack-vameter/platforms/vameter/main/hal_vameter/utils/wear_levelling/wear_levelling.h": {
+    "mtime": 1793042101.498202,
+    "seen": 1798820484.0952594,
+    "ast_hash": "0d03b30d93ccc3c345a15bcdec49c0e9",
+    "semantic_hash": ""
+  },
+  "m5stack-vameter/platforms/vameter/main/hal_vameter/utils/wifi/wifi.c": {
+    "mtime": 1793042101.4997225,
+    "seen": 1798820484.095262,
+    "ast_hash": "1e78957e3a90299100afd07415ecf647",
+    "semantic_hash": ""
+  },
+  "m5stack-vameter/platforms/vameter/main/hal_vameter/utils/wifi/wifi.h": {
+    "mtime": 1793042101.5002427,
+    "seen": 1798820484.0952628,
+    "ast_hash": "dd1f92b441be0d2c76330cc166e23d10",
+    "semantic_hash": ""
+  },
+  "m5stack-vameter/platforms/vameter/main/idf_component.yml": {
+    "mtime": 1793042101.500754,
+    "seen": 1798820484.0952632,
+    "ast_hash": "b4973b1c95ed4fa97b4735757bffc814",
+    "semantic_hash": ""
+  },
+  "m5stack-vameter/platforms/vameter/main/vameter_user_demo.cpp": {
+    "mtime": 1793042101.505273,
+    "seen": 1798820484.0952637,
+    "ast_hash": "d032d2ac5c91dfdca1356f05be79a877",
+    "semantic_hash": ""
+  },
+  "m5stack-vameter/platforms/vameter/merge_firmware.sh": {
+    "mtime": 1793042101.505273,
+    "seen": 1798820484.0952642,
+    "ast_hash": "3b4af512e50160d482b167a761141dc6",
+    "semantic_hash": ""
+  },
+  "m5stack-vameter/platforms/vameter/upload_asset_pool.sh": {
+    "mtime": 1793042101.513933,
+    "seen": 1798820484.095265,
+    "ast_hash": "60cd7bb33a71bf0c3ff926f035f1d5b7",
+    "semantic_hash": ""
+  },
+  "m5stack-vameter/repos.json": {
+    "mtime": 1793042101.513933,
+    "seen": 1798820484.0952656,
+    "ast_hash": "79ba2b6ec09925e38286c2d9e66d26f4",
+    "semantic_hash": ""
+  },
+  "read_serial.py": {
+    "mtime": 1791024733.536522,
+    "seen": 1798820484.095266,
+    "ast_hash": "e1d6b8ed66dc987c4c8f98cd69ca07fd",
+    "semantic_hash": ""
+  },
+  "sd-logger/download_logs.py": {
+    "mtime": 1795803344.6114776,
+    "seen": 1798820484.0952666,
+    "ast_hash": "8d7ff6b4b6d08e8c5ba0a63b1a8eea42",
+    "semantic_hash": ""
+  },
+  "sd-logger/log_viewer.py": {
+    "mtime": 1795803344.6135142,
+    "seen": 1798820484.0952673,
+    "ast_hash": "9e5d43e1e481387c61237948f57dfafe",
+    "semantic_hash": ""
+  },
+  "sd-logger/main/boot_logo.h": {
+    "mtime": 1793042101.5675688,
+    "seen": 1798820484.0952678,
+    "ast_hash": "ef5bd35cfd7f8841efaa32ebe4767a0f",
+    "semantic_hash": ""
+  },
+  "sd-logger/main/clamp_sensor.c": {
+    "mtime": 1794147878.7096584,
+    "seen": 1798820484.0952682,
+    "ast_hash": "6a4943745a5dc95b3221f8b44a4bcf84",
+    "semantic_hash": ""
+  },
+  "sd-logger/main/clamp_sensor.h": {
+    "mtime": 1793042101.5803218,
+    "seen": 1798820484.095269,
+    "ast_hash": "ef06fb24a8b4e30f1759f74c72accf73",
+    "semantic_hash": ""
+  },
+  "sd-logger/main/config_pins.h": {
+    "mtime": 1795803344.6150434,
+    "seen": 1798820484.0952694,
+    "ast_hash": "6b1078134adb9ca720da4d45fc88bddf",
+    "semantic_hash": ""
+  },
+  "sd-logger/main/display_gc9a01.c": {
+    "mtime": 1795803344.6160562,
+    "seen": 1798820484.09527,
+    "ast_hash": "fd9bb16603945feb9b7148987b5f3f31",
+    "semantic_hash": ""
+  },
+  "sd-logger/main/display_gc9a01.h": {
+    "mtime": 1793042101.5976267,
+    "seen": 1798820484.0952706,
+    "ast_hash": "e5ee68038e0ee8b6e28840f54e5de28e",
+    "semantic_hash": ""
+  },
+  "sd-logger/main/display_st7920.c": {
+    "mtime": 1796834550.8730867,
+    "seen": 1798820484.095271,
+    "ast_hash": "194d2ee608f6e1bce7274d78ecb99056",
+    "semantic_hash": ""
+  },
+  "sd-logger/main/display_st7920.h": {
+    "mtime": 1795803344.6160562,
+    "seen": 1798820484.0952716,
+    "ast_hash": "70fa623009883db6ef3aa9956b13377e",
+    "semantic_hash": ""
+  },
+  "sd-logger/main/ds3231.c": {
+    "mtime": 1795803344.6176374,
+    "seen": 1798820484.0952723,
+    "ast_hash": "1b37ce318270ccf44c196f2acfcd0c9b",
+    "semantic_hash": ""
+  },
+  "sd-logger/main/ds3231.h": {
+    "mtime": 1793042101.6103644,
+    "seen": 1798820484.095273,
+    "ast_hash": "e7eee9a870f1640b07ad7c96d05c506e",
+    "semantic_hash": ""
+  },
+  "sd-logger/main/idf_component.yml": {
+    "mtime": 1795803344.6191487,
+    "seen": 1798820484.0952735,
+    "ast_hash": "6e726ce7a89161c66fd7fb7eb7812ebb",
+    "semantic_hash": ""
+  },
+  "sd-logger/main/ina228.c": {
+    "mtime": 1795803344.6201532,
+    "seen": 1798820484.095274,
+    "ast_hash": "6cb97d4fd73e9d22be0342d96970409c",
+    "semantic_hash": ""
+  },
+  "sd-logger/main/ina228.h": {
+    "mtime": 1795803344.621158,
+    "seen": 1798820484.0952744,
+    "ast_hash": "777edb25f5f8cb0bae899210935557c1",
+    "semantic_hash": ""
+  },
+  "sd-logger/main/main.c": {
+    "mtime": 1795803344.6216657,
+    "seen": 1798820484.095275,
+    "ast_hash": "815918eb745c8ae477b1720fab276aca",
+    "semantic_hash": ""
+  },
+  "sd-logger/main/power_mgr.c": {
+    "mtime": 1795803344.6226814,
+    "seen": 1798820484.0952759,
+    "ast_hash": "60f5d2843fc28d8988e8c279cf5a16ee",
+    "semantic_hash": ""
+  },
+  "sd-logger/main/power_mgr.h": {
+    "mtime": 1795803344.6231868,
+    "seen": 1798820484.0952764,
+    "ast_hash": "b30786f00b461e524511537686a95fc5",
+    "semantic_hash": ""
+  },
+  "sd-logger/main/sd_logger.c": {
+    "mtime": 1795803344.623701,
+    "seen": 1798820484.0952768,
+    "ast_hash": "e313665fe07ffb54e018f9494ae225bf",
+    "semantic_hash": ""
+  },
+  "sd-logger/main/sd_logger.h": {
+    "mtime": 1795803344.625209,
+    "seen": 1798820484.0952773,
+    "ast_hash": "4f36c7bc8232ffdfaef753bf9fe896b1",
+    "semantic_hash": ""
+  },
+  "sd-logger/main/status_led.c": {
+    "mtime": 1794147878.7162597,
+    "seen": 1798820484.095278,
+    "ast_hash": "9d267065c1728878dfeec085211cc1e2",
+    "semantic_hash": ""
+  },
+  "sd-logger/main/status_led.h": {
+    "mtime": 1794147878.7167704,
+    "seen": 1798820484.0952785,
+    "ast_hash": "6d5982e0c946f547104a11982f36c3f5",
+    "semantic_hash": ""
+  },
+  "sd-logger/main/wifi_portal.c": {
+    "mtime": 1795803344.6257176,
+    "seen": 1798820484.0952792,
+    "ast_hash": "d861637979e74982891dd12f45c0f541",
+    "semantic_hash": ""
+  },
+  "sd-logger/main/wifi_portal.h": {
+    "mtime": 1794147878.7167704,
+    "seen": 1798820484.0952797,
+    "ast_hash": "22c63a2dd918ab3320e24bad74906573",
+    "semantic_hash": ""
+  },
+  "README.md": {
+    "mtime": 1795199911.884836,
+    "seen": 1798820484.0952804,
+    "ast_hash": "ad4dc5529e23fc96f434089406d1846c",
+    "semantic_hash": ""
+  },
+  "VAMeter-Firmware/CMakeLists.txt": {
+    "mtime": 1794147878.5779788,
+    "seen": 1798820484.095314,
+    "ast_hash": "68e05331759eacf064a816128868cb61",
+    "semantic_hash": ""
+  },
+  "VAMeter-Firmware/README.md": {
+    "mtime": 1794147878.5789828,
+    "seen": 1798820484.0953145,
+    "ast_hash": "1620e3706ddb03037ee80f54e5fe0cd3",
+    "semantic_hash": ""
+  },
+  "VAMeter-Firmware/app/assets/web/syscfg.html": {
+    "mtime": 1794147878.6644866,
+    "seen": 1798820484.0953152,
+    "ast_hash": "01ad23e49b35009f8c7463ffa6ed10a8",
+    "semantic_hash": ""
+  },
+  "VAMeter-Firmware/platforms/desktop/CMakeLists.txt": {
+    "mtime": 1794147878.6696186,
+    "seen": 1798820484.0953157,
+    "ast_hash": "e4ef9dceedbaf8fd7c31b6ecf3e5a350",
+    "semantic_hash": ""
+  },
+  "VAMeter-Firmware/platforms/vameter/CMakeLists.txt": {
+    "mtime": 1794147878.6731772,
+    "seen": 1798820484.0953164,
+    "ast_hash": "8c2b10dd2dac0cc044d48f39f62700f1",
+    "semantic_hash": ""
+  },
+  "VAMeter-Firmware/platforms/vameter/README.md": {
+    "mtime": 1794147878.6741965,
+    "seen": 1798820484.095317,
+    "ast_hash": "9845b2ea11cfd7d8bb3bcf978da4fc4d",
+    "semantic_hash": ""
+  },
+  "VAMeter-Firmware/platforms/vameter/main/CMakeLists.txt": {
+    "mtime": 1794147878.6757083,
+    "seen": 1798820484.0953176,
+    "ast_hash": "52b6737b909afdc883fe4a312ebbe687",
+    "semantic_hash": ""
+  },
+  "VAMeter-Firmware/platforms/vameter/main/hal_vameter/utils/INA226/README.md": {
+    "mtime": 1794147878.686322,
+    "seen": 1798820484.0953183,
+    "ast_hash": "65f66aff442d0da16ea4203de3939177",
+    "semantic_hash": ""
+  },
+  "WIRING.md": {
+    "mtime": 1795803344.6079228,
+    "seen": 1798820484.0953188,
+    "ast_hash": "0c62c5b8e463236beff3016d7c59df9f",
+    "semantic_hash": ""
+  },
+  "clamp-meter/CMakeLists.txt": {
+    "mtime": 1794147878.6995082,
+    "seen": 1798820484.0953193,
+    "ast_hash": "a3d05ddd6ff4f741842703b00c964fc3",
+    "semantic_hash": ""
+  },
+  "clamp-meter/main/CMakeLists.txt": {
+    "mtime": 1794147878.702032,
+    "seen": 1798820484.0953197,
+    "ast_hash": "22b798cd0ec00d5cb014c9f940b8ed61",
+    "semantic_hash": ""
+  },
+  "feather-clampmeter/CMakeLists.txt": {
+    "mtime": 1793042101.288509,
+    "seen": 1798820484.0953202,
+    "ast_hash": "a3d05ddd6ff4f741842703b00c964fc3",
+    "semantic_hash": ""
+  },
+  "feather-clampmeter/main/CMakeLists.txt": {
+    "mtime": 1793042101.2996757,
+    "seen": 1798820484.095321,
+    "ast_hash": "5c9bc357b7864402d41e70f79cf2181d",
+    "semantic_hash": ""
+  },
+  "kopplingsschema.html": {
+    "mtime": 1794147878.7060993,
+    "seen": 1798820484.0953217,
+    "ast_hash": "cb3fd4c3849772cb90965dc629782120",
+    "semantic_hash": ""
+  },
+  "m5stack-vameter/CMakeLists.txt": {
+    "mtime": 1793042101.3269587,
+    "seen": 1798820484.0953221,
+    "ast_hash": "68e05331759eacf064a816128868cb61",
+    "semantic_hash": ""
+  },
+  "m5stack-vameter/README.md": {
+    "mtime": 1793042101.3269587,
+    "seen": 1798820484.0953228,
+    "ast_hash": "1620e3706ddb03037ee80f54e5fe0cd3",
+    "semantic_hash": ""
+  },
+  "m5stack-vameter/app/assets/web/syscfg.html": {
+    "mtime": 1793042101.4430408,
+    "seen": 1798820484.0953233,
+    "ast_hash": "01ad23e49b35009f8c7463ffa6ed10a8",
+    "semantic_hash": ""
+  },
+  "m5stack-vameter/platforms/desktop/CMakeLists.txt": {
+    "mtime": 1793042101.4552276,
+    "seen": 1798820484.0953238,
+    "ast_hash": "e4ef9dceedbaf8fd7c31b6ecf3e5a350",
+    "semantic_hash": ""
+  },
+  "m5stack-vameter/platforms/vameter/CMakeLists.txt": {
+    "mtime": 1793042101.457248,
+    "seen": 1798820484.0953248,
+    "ast_hash": "8c2b10dd2dac0cc044d48f39f62700f1",
+    "semantic_hash": ""
+  },
+  "m5stack-vameter/platforms/vameter/README.md": {
+    "mtime": 1793042101.457248,
+    "seen": 1798820484.0953252,
+    "ast_hash": "9845b2ea11cfd7d8bb3bcf978da4fc4d",
+    "semantic_hash": ""
+  },
+  "m5stack-vameter/platforms/vameter/main/CMakeLists.txt": {
+    "mtime": 1793042101.4658823,
+    "seen": 1798820484.0953257,
+    "ast_hash": "52b6737b909afdc883fe4a312ebbe687",
+    "semantic_hash": ""
+  },
+  "m5stack-vameter/platforms/vameter/main/hal_vameter/utils/INA226/README.md": {
+    "mtime": 1793042101.4936535,
+    "seen": 1798820484.0953262,
+    "ast_hash": "65f66aff442d0da16ea4203de3939177",
+    "semantic_hash": ""
+  },
+  "sd-logger/CMakeLists.txt": {
+    "mtime": 1793042101.5210118,
+    "seen": 1798820484.0953267,
+    "ast_hash": "b60f0bf2ae2945c4de24519fdc9d411e",
+    "semantic_hash": ""
+  },
+  "sd-logger/main/CMakeLists.txt": {
+    "mtime": 1795803344.6145327,
+    "seen": 1798820484.0953271,
+    "ast_hash": "2adf15bce57e530aa5b43da23b8879ef",
+    "semantic_hash": ""
+  }
+}

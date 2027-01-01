@@ -1,0 +1,1 @@
+{"nodes": [{"id": "$graphify-root$_vameter_firmware_app_assets_localization_text_pool_text_pool_map_h", "label": "text_pool_map.h", "file_type": "code", "source_file": "VAMeter-Firmware/app/assets/localization/text_pool/text_pool_map.h", "source_location": "L1"}], "edges": [], "raw_calls": [], "parse_errors": {"first_error_line": 5, "multiline_error": false}}
